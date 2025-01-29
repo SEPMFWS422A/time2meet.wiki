@@ -2,10 +2,10 @@
 
 
 * Umfrage-Feature weiterentwickeln !important
-* Grünliche Event-Farbe in Magenta
-* Handy-Ansicht !important
-* Add feature: ics download, nur bestimmte Events.
-* Profilbild unterstütz nur bildformate
+* Grünliche Event-Farbe in Magenta Ticket [#77](https://github.com/orgs/SEPMFWS422A/projects/1/views/1?pane=issue&itemId=95632596&issue=SEPMFWS422A%7Ctime2meet%7C77)
+* Handy-Ansicht !important Ticket [#74](https://github.com/orgs/SEPMFWS422A/projects/1?pane=issue&itemId=95632123&issue=SEPMFWS422A%7Ctime2meet%7C74)
+* Add feature: ics download, nur bestimmte Events. Ticket [#75](https://github.com/orgs/SEPMFWS422A/projects/1/views/1?pane=issue&itemId=95632185&issue=SEPMFWS422A%7Ctime2meet%7C75)
+* Profilbild unterstütz nur bildformate Ticket [#76](https://github.com/orgs/SEPMFWS422A/projects/1/views/1?pane=issue&itemId=95632285&issue=SEPMFWS422A%7Ctime2meet%7C76)
 
 
 
