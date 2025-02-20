@@ -8,8 +8,9 @@
 * Profilbild unterstütz nur bildformate Ticket [#76](https://github.com/orgs/SEPMFWS422A/projects/1/views/1?pane=issue&itemId=95632285&issue=SEPMFWS422A%7Ctime2meet%7C76)
 
 # 20.02.2025 Kundentermin
-* Kalenderansicht muss für Handyansicht angepasst werden(zu breit)
-* Vali der Event Datum muss angepasst werden, zum einen kann man vergangenheit noch eintragen 2024 und Datum und zeit separieren.
+* Kalenderansicht muss für Handyansicht angepasst werden(zu breit)[#110](https://github.com/orgs/SEPMFWS422A/projects/1?pane=issue&itemId=98721117&issue=SEPMFWS422A%7Ctime2meet%7C110)
+* Validierung der Event Datum muss angepasst werden, zum einen kann man vergangenheit noch eintragen 2024 [#113](https://github.com/SEPMFWS422A/time2meet/issues/113)
+* Bei Eventerstellung soll Datum und Zeit Angabe separiert passieren. [#115] (https://github.com/SEPMFWS422A/time2meet/issues/115)
 * Umfrage hinzufügen, dass pro tag mehrere Uhrzeiten ausgewählt werden kann.
 * Umfrage für teilnehmer separieren, so das Option getrennt von Datum beantwortet wird.
 * Sign Up entfernen
