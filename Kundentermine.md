@@ -16,5 +16,6 @@
 * Sign Up entfernen
 * Farbe im Header anpassen beim auswahl von items / general Farb einpassung vornehmen
 * Schriftgröße anpassen
+*Login Fehlermeldung muss angepasst werden. [#111] (https://github.com/SEPMFWS422A/time2meet/issues/111)
 
 
