@@ -24,5 +24,8 @@
 * Gruppenliste soll alphabetisch sortiert sein, in favorisierter und unfavorisierter Liste
 * Laden der Freundesliste dauert lange wegen Aufruf der Profilbilder
 * FEEDBACK: Vorstellung der Änderungen & Kunde soll App nutzen und testen --> verbinden wie in einem Tutorial
+* Handyansicht bei Umfragen erstellen
+* Design der Umfragen
+* Umfragen erstellen Button um platzieren
 
 
