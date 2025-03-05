@@ -18,4 +18,11 @@
 * Schriftgröße anpassen
 *Login Fehlermeldung muss angepasst werden. [#111](https://github.com/SEPMFWS422A/time2meet/issues/111)
 
+# 05.03.2025 Kundentermin
+* Wenn man sich auslogged und auf den zurück Button geht kommt man zurück in die App und kann Daten einsehen -> Man sollte komplett ausgelogged sein
+* Wenn man sich einloggen möchte und auf "Enter" klickt, dann sollte der Login versucht werden 
+* Gruppenliste soll alphabetisch sortiert sein, in favorisierter und unfavorisierter Liste
+* Laden der Freundesliste dauert lange wegen Aufruf der Profilbilder
+* FEEDBACK: Vorstellung der Änderungen & Kunde soll App nutzen und testen --> verbinden wie in einem Tutorial
+
 
