@@ -1,5 +1,8 @@
 ### Software Engineering
 
+Erstellte Ticket:
+(coming soon)
+
 Tickets bearbeitet:
 * Klick auf einen Leeren Kalender [#24](https://github.com/SEPMFWS422A/time2meet/issues/24)
 * Statischer Kalender [#6](https://github.com/SEPMFWS422A/time2meet/issues/6) (1/3 gemacht mit Finn und Mohamed)
