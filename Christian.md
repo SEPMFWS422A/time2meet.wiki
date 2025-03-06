@@ -2,6 +2,9 @@
 
 ### Software Engineering
 
+Teilnahme an Kundenmeetings
+Teilnahme an Weekly Meetings
+
 Ideen mit eingebracht:
 * Saubere Modal Erstellung mit austauschbarem Template aber gleicher Komponente
 
