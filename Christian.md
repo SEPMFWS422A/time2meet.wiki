@@ -23,5 +23,8 @@ Reviews/Qualitätssicherung:
 * Handy Ansicht für die Listen in der Homepage [#81](https://github.com/SEPMFWS422A/time2meet/issues/81)
 * Handy Ansicht für die Navbar [#82](https://github.com/SEPMFWS422A/time2meet/issues/82)
 * Einzelne Gruppenansicht [#107](https://github.com/SEPMFWS422A/time2meet/issues/107)
+
+
+### Ausstehend
 * 120 review machen
 * 121 review machen
