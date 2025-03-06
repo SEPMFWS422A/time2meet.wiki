@@ -1,14 +1,5 @@
 ### Software Engineering
 
-Reviews:
-* e2e Test für Login Seite (Frontend) [#52](https://github.com/SEPMFWS422A/time2meet/issues/52)
-* e2e Test für die Registrierungsseite (Frontend) [#53](https://github.com/SEPMFWS422A/time2meet/issues/53)
-* Handy Ansicht für den Kalender [#80](https://github.com/SEPMFWS422A/time2meet/issues/80)
-* Handy Ansicht für die Listen in der Homepage [#81](https://github.com/SEPMFWS422A/time2meet/issues/81)
-* Handy Ansicht für die Navbar [#82](https://github.com/SEPMFWS422A/time2meet/issues/82)
-* Einzelne Gruppenansicht [#107](https://github.com/SEPMFWS422A/time2meet/issues/107)
-
-
 Tickets bearbeitet:
 * Klick auf einen Leeren Kalender [#24](https://github.com/SEPMFWS422A/time2meet/issues/24)
 * Statischer Kalender [#6](https://github.com/SEPMFWS422A/time2meet/issues/6) (1/3 gemacht mit Finn und Mohamed)
@@ -20,7 +11,15 @@ Tickets bearbeitet:
 
 
 ### DevOps & Testing
-Tests:
+
+Geschriebene Tests:
 * AddEventModal e2e Tests [#60](https://github.com/SEPMFWS422A/time2meet/issues/60)
 * Statischen Kalender Testen e2e [#20](https://github.com/SEPMFWS422A/time2meet/issues/20) (1/4 gemacht mit Finn Mohamed und Ileana)
 
+Reviews/Qualitätssicherung:
+* e2e Test für Login Seite (Frontend) [#52](https://github.com/SEPMFWS422A/time2meet/issues/52)
+* e2e Test für die Registrierungsseite (Frontend) [#53](https://github.com/SEPMFWS422A/time2meet/issues/53)
+* Handy Ansicht für den Kalender [#80](https://github.com/SEPMFWS422A/time2meet/issues/80)
+* Handy Ansicht für die Listen in der Homepage [#81](https://github.com/SEPMFWS422A/time2meet/issues/81)
+* Handy Ansicht für die Navbar [#82](https://github.com/SEPMFWS422A/time2meet/issues/82)
+* Einzelne Gruppenansicht [#107](https://github.com/SEPMFWS422A/time2meet/issues/107)
