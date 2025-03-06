@@ -43,3 +43,6 @@ Reviews/Qualitätssicherung:
 * 113 mit Finn weiter machen (Refactoring von dem Add Event Modal)
 * Profilbild muss nur Bildformate unterstützen
  [#76](https://github.com/SEPMFWS422A/time2meet/issues/76)
+* Anbindungs ans Frontend der Post API für Umfrage erstellen [#132](https://github.com/SEPMFWS422A/time2meet/issues/132)
+* Post API für Umfrage erstellen [#131](https://github.com/SEPMFWS422A/time2meet/issues/131)
+
