@@ -2,7 +2,8 @@
 
 ### Software Engineering
 
-Teilnahme an Kundenmeetings
+Teilnahme an Kundenmeetings 
+
 Teilnahme an Weekly Meetings
 
 Ideen mit eingebracht:
@@ -54,4 +55,3 @@ Reviews/Qualitätssicherung:
  [#76](https://github.com/SEPMFWS422A/time2meet/issues/76)
 * Anbindungs ans Frontend der Post API für Umfrage erstellen [#132](https://github.com/SEPMFWS422A/time2meet/issues/132) Test
 * Post API für Umfrage erstellen [#131](https://github.com/SEPMFWS422A/time2meet/issues/131) Test
-
