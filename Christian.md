@@ -3,7 +3,7 @@
 ### Software Engineering
 
 Ideen mit eingebracht:
--Modal Erstellung
+* Saubere Modal Erstellung mit austauschbarem Template aber gleicher Komponente
 
 Erstellte Ticket:
 (coming soon)
