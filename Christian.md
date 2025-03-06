@@ -2,6 +2,9 @@
 
 ### Software Engineering
 
+Ideen mit eingebracht:
+-Modal Erstellung
+
 Erstellte Ticket:
 (coming soon)
 
