@@ -33,3 +33,5 @@ Reviews/Qualitätssicherung:
 
 ### Ticket bearbeiten/Programmieren (Software Engineering)
 * 113 mit Finn weiter machen (Refactoring von dem Add Event Modal)
+* Profilbild muss nur Bildformate unterstützen
+ [#76](https://github.com/SEPMFWS422A/time2meet/issues/76)
