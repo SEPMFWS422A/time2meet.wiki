@@ -1,5 +1,7 @@
 # Ausarbeitung des Projekts
 ## Software Engineering
+Ticketverwaltung
+Retro
 ### Tickets alleine gemacht
 Ticket [#118](https://github.com/SEPMFWS422A/time2meet/issues/118) --> kleines Ticket button entfernen
 
