@@ -25,11 +25,11 @@ Reviews/Qualitätssicherung:
 * Einzelne Gruppenansicht [#107](https://github.com/SEPMFWS422A/time2meet/issues/107)
 
 
-### Ausstehend
-# Reviews
+# Ausstehend
+### Reviews
 * 120 review machen
 * 121 review machen
 * [100](https://github.com/SEPMFWS422A/time2meet/issues/100) review machen
 
-# Ticket bearbeiten/Programmieren (Software Engineering)
+### Ticket bearbeiten/Programmieren (Software Engineering)
 * 113 mit Finn weiter machen (Refactoring von dem Add Event Modal)
