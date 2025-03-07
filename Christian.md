@@ -29,19 +29,20 @@ Geschriebene Tests:
 * Statischen Kalender Testen e2e [#20](https://github.com/SEPMFWS422A/time2meet/issues/20) (1/4 gemacht mit Finn Mohamed und Ileana)
 
 Reviews/Qualitätssicherung:
-* e2e Test für Login Seite (Frontend) [#52](https://github.com/SEPMFWS422A/time2meet/issues/52)
-* e2e Test für die Registrierungsseite (Frontend) [#53](https://github.com/SEPMFWS422A/time2meet/issues/53)
-* Handy Ansicht für den Kalender [#80](https://github.com/SEPMFWS422A/time2meet/issues/80)
-* Handy Ansicht für die Listen in der Homepage [#81](https://github.com/SEPMFWS422A/time2meet/issues/81)
-* Handy Ansicht für die Navbar [#82](https://github.com/SEPMFWS422A/time2meet/issues/82)
-* Einzelne Gruppenansicht [#107](https://github.com/SEPMFWS422A/time2meet/issues/107)
+* e2e Test für Login Seite (Frontend) [#52](https://github.com/SEPMFWS422A/time2meet/issues/52) | review gemachen
+* e2e Test für die Registrierungsseite (Frontend) [#53](https://github.com/SEPMFWS422A/time2meet/issues/53) | review gemachen
+* Handy Ansicht für den Kalender [#80](https://github.com/SEPMFWS422A/time2meet/issues/80) | review gemachen
+* Handy Ansicht für die Listen in der Homepage [#81](https://github.com/SEPMFWS422A/time2meet/issues/81) | review gemachen
+* Handy Ansicht für die Navbar [#82](https://github.com/SEPMFWS422A/time2meet/issues/82) | review gemachen
+* Einzelne Gruppenansicht [#107](https://github.com/SEPMFWS422A/time2meet/issues/107) | review gemachen
+* [120](https://github.com/SEPMFWS422A/time2meet/issues/100) | review gemachen
+* [121](https://github.com/SEPMFWS422A/time2meet/issues/100) | review gemachen
+* [100](https://github.com/SEPMFWS422A/time2meet/issues/100) | review gemachen
 
 
 # Ausstehend
 ### Reviews
-* 120 review machen
-* 121 review machen
-* [100](https://github.com/SEPMFWS422A/time2meet/issues/100) review machen
+-
 
 ### Ticket bearbeiten/Programmieren (Software Engineering)
 * 113 mit Finn weiter machen (Refactoring von dem Add Event Modal)
