@@ -1,7 +1,8 @@
 # Ausarbeitung des Projekts
 ## Software Engineering
-Ticketverwaltung
-Retro
+* Ticketverwaltung
+* retroperspektiv teilgenommen
+* Kundenreview teilgenommen / vorgestellt
 ### Tickets alleine gemacht
 Ticket [#118](https://github.com/SEPMFWS422A/time2meet/issues/118) --> kleines Ticket button entfernen
 
@@ -43,6 +44,7 @@ Ticket [#99](https://github.com/SEPMFWS422A/time2meet/issues/99) --> Events Sche
 ## DevOps & Testing
 ### Tickets alleine gemacht
 Ticket [#59](https://github.com/SEPMFWS422A/time2meet/issues/59) --> End to End Profilsettings
+Ticket [#119](https://github.com/SEPMFWS422A/time2meet/issues/119) --> Qualitätssicherung
 
 ### Tickets mit Punkteverteilung
 Ticket [#13](https://github.com/SEPMFWS422A/time2meet/issues/13) --> Integration Test
