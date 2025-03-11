@@ -16,11 +16,12 @@ Tickets bearbeitet:
 * Klick auf einen Leeren Kalender [#24](https://github.com/SEPMFWS422A/time2meet/issues/24)
 * Statischer Kalender [#6](https://github.com/SEPMFWS422A/time2meet/issues/6) (1/3 gemacht mit Finn und Mohamed)
 * Post API für Umfrage erstellen [#131](https://github.com/SEPMFWS422A/time2meet/issues/131)
-*Profilbild muss nur Bildformate unterstützen [#76](https://github.com/SEPMFWS422A/time2meet/issues/76)
+* Profilbild muss nur Bildformate unterstützen [#76](https://github.com/SEPMFWS422A/time2meet/issues/76)
+* Handy Ansicht für den Kalender (50%, Pair Programming mit Finn) [#80](https://github.com/SEPMFWS422A/time2meet/issues/80)
 
 * Breite des Kalenders anpassen [#72](https://github.com/SEPMFWS422A/time2meet/issues/72) (kein nennenswertes Ticket)
 * Handy Ansicht für die Modals [#79](https://github.com/SEPMFWS422A/time2meet/issues/79) (kein nennenswertes Ticket)
-* Handy Ansicht für die Profilverwalten page #85 (kein nennenswertes Ticket)
+* Handy Ansicht für die Profilverwalten page [#85](https://github.com/SEPMFWS422A/time2meet/issues/85) (kein nennenswertes Ticket)
 * Handy Ansicht für Loginpage [#83](https://github.com/SEPMFWS422A/time2meet/issues/83) (kein nennenswertes Ticket)
 
 
