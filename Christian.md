@@ -16,6 +16,7 @@ Tickets bearbeitet:
 * Klick auf einen Leeren Kalender [#24](https://github.com/SEPMFWS422A/time2meet/issues/24)
 * Statischer Kalender [#6](https://github.com/SEPMFWS422A/time2meet/issues/6) (1/3 gemacht mit Finn und Mohamed)
 * Post API für Umfrage erstellen [#131](https://github.com/SEPMFWS422A/time2meet/issues/131)
+*Profilbild muss nur Bildformate unterstützen [#76](https://github.com/SEPMFWS422A/time2meet/issues/76)
 
 * Breite des Kalenders anpassen [#72](https://github.com/SEPMFWS422A/time2meet/issues/72) (kein nennenswertes Ticket)
 * Handy Ansicht für die Modals [#79](https://github.com/SEPMFWS422A/time2meet/issues/79) (kein nennenswertes Ticket)
@@ -29,6 +30,8 @@ Geschriebene Tests:
 * AddEventModal e2e Tests [#60](https://github.com/SEPMFWS422A/time2meet/issues/60)
 * Statischen Kalender Testen e2e [#20](https://github.com/SEPMFWS422A/time2meet/issues/20) (1/4 gemacht mit Finn Mohamed und Ileana)
 * Unit Test für den POST Survey Endpoint [#153](https://github.com/SEPMFWS422A/time2meet/issues/153)
+* Unit Tests for Profile Picture Upload
+ [#160](https://github.com/SEPMFWS422A/time2meet/issues/160)
 
 Reviews/Qualitätssicherung:
 * e2e Test für Login Seite (Frontend) [#52](https://github.com/SEPMFWS422A/time2meet/issues/52) | review gemacht
