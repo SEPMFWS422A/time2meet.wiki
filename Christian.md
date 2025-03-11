@@ -18,6 +18,7 @@ Tickets bearbeitet:
 * Post API für Umfrage erstellen [#131](https://github.com/SEPMFWS422A/time2meet/issues/131)
 * Profilbild muss nur Bildformate unterstützen [#76](https://github.com/SEPMFWS422A/time2meet/issues/76)
 * Handy Ansicht für den Kalender (50%, Pair Programming mit Finn) [#80](https://github.com/SEPMFWS422A/time2meet/issues/80)
+* Umfrage als Nutzer erstellen (33%, mit Finn & Ileana) [#87](https://github.com/SEPMFWS422A/time2meet/issues/87)
 
 * Breite des Kalenders anpassen [#72](https://github.com/SEPMFWS422A/time2meet/issues/72) (kein nennenswertes Ticket)
 * Handy Ansicht für die Modals [#79](https://github.com/SEPMFWS422A/time2meet/issues/79) (kein nennenswertes Ticket)
