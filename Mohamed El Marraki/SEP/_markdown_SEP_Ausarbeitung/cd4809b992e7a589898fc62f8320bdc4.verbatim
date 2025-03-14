@@ -1,0 +1,3 @@
+- [ba6101b](https://github.com/SEPMFWS422A/time2meet/commit/ba6101bd0c5dd77201bd689bde14fdacaec5d924): Implementierung group API Endpunkt
+- [1cf1faf](https://github.com/SEPMFWS422A/time2meet/commit/1cf1fafa68477f188865f5bda4b3f77f34154c17): Überarbeitung des Codes basierend auf Review Feedback.
+- [540ea4c](https://github.com/SEPMFWS422A/time2meet/commit/540ea4c9b9517585b3567474fdf0560efb94bd44) und [7d56e80](https://github.com/SEPMFWS422A/time2meet/commit/7d56e8073c5e3b90b6e70c44a1dafc4c4523644e): Aktualisierung von Datei 'src/app/api/groups/[id]/route.ts'

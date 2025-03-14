@@ -1,4 +1,4 @@
-\documentclass[a4paper, numbers=withenddot, 11pt]{scrartcl}
+\documentclass[a4paper, numbers=withenddot, 10pt]{scrartcl}
 
 % Vorlage fuer Ausarbeitungen
 % Getestet mit pdfTeX; Kodierung: UTF8
@@ -6,9 +6,9 @@
 
 % Hier Daten eintragen:
 \newcommand{\name}{Mohamed El Marraki}
-\newcommand{\modulname}{Sodtware Engineering Project}
+\newcommand{\modulname}{Software Engineering Project}
 \newcommand{\thema}{SEP Ausarbeitung}
-\newcommand{\hochschule}{Fachhochschule der Wirtschaft FHDW}
+\newcommand{\hochschule}{Fachhochschule der Wirtschaft Mettmann}
 \newcommand{\datum}{\today}
 % Ende der Daten
 
@@ -30,10 +30,14 @@
 
 \usepackage{listings}
 \renewcommand{\lstlistingname}{Listing}
-\lstset{basicstyle=\small\ttfamily, breaklines=true, keepspaces=true, columns=fixed}
+\lstset{basicstyle=\small\ttfamily, breaklines=true, breakatwhitespace=true, columns=fullflexible}  %keepspaces=true,
 
 \title{\thema}
 \author{\name\\ \hochschule \\[5mm] Schriftliche Ausarbeitung im Modul\\ „\modulname“}
+
+\usepackage[a4paper, margin=2cm]{geometry}
+\usepackage[breaklinks=true]{hyperref}
+\usepackage{breakurl}
 
 % Konfiguration fuer Markdown:
 \usepackage[
@@ -45,6 +49,8 @@
     ]{markdown}
 \usepackage{float}\floatplacement{figure}{htbp} % Platzierung von Abbildungen und Tabellen
 % Ende der Markdownkonfiguration
+
+
 
 \begin{document}
 \maketitle
