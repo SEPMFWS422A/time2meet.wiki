@@ -26,10 +26,39 @@
 * Integrationstest für POST /api/user/[id]/uploadProfilePic erstellen [#178](https://github.com/SEPMFWS422A/time2meet/issues/178)
 
 ## Technische Beiträge:
-### Eigenständig bearbeitete Tickets im Bereich Software Engineering:
+
+### Direkte Commits ohne Ticket-Bezug
+
+* [b82fe1e](https://github.com/SEPMFWS422A/time2meet/commit/b82fe1edbada37239a02e3b08dd9e90f756795a4) Änderungen an dem Layout der Main-Page
+
+### Eigenständig bearbeitete Tickets bzw. Commits im Bereich Software Engineering:
 
 * Ticket [#24](https://github.com/SEPMFWS422A/time2meet/issues/24): Ein Modal-Fenster soll sich öffnen, sodass man Events/Termine in seinem Kalender eintragen kann.
   - [eb83b02](https://github.com/SEPMFWS422A/time2meet/commit/eb83b0204a73fdf1337087f3c0e1b1d8ce1c4865).
+  - [798c30f](https://github.com/SEPMFWS422A/time2meet/commit/798c30fd6157032b85c05ca13fa1f78ec6f4dca4)
+  - [6faba70](https://github.com/SEPMFWS422A/time2meet/commit/6faba703da6ab69b54f9494276718a7b20bced60)
+
+* Ticket [#72](https://github.com/SEPMFWS422A/time2meet/issues/72): Breite des Kalenders anpassen.
+  - [b9aeb5d](https://github.com/SEPMFWS422A/time2meet/commit/b9aeb5d1a3dad429a2f12672215cb97c81913a20)
+
+* Ticket [#76](https://github.com/SEPMFWS422A/time2meet/issues/76): Profilbild darf nur Bildformate unterstützen
+  - [5dd1363](https://github.com/SEPMFWS422A/time2meet/commit/5dd13639a3bd2200994d4446aa4f70328c1fe7d2)
+  - [74692a9](https://github.com/SEPMFWS422A/time2meet/commit/74692a9fb464c3126358281910c700f3008045e0)
+
+* Ticket [#79](https://github.com/SEPMFWS422A/time2meet/issues/79): Handy Ansicht für die Modale
+  - [c4f588f](https://github.com/SEPMFWS422A/time2meet/commit/c4f588f97678cb8b5095c24411be6e5b4c5602ba)
+
+* Ticket [#83](https://github.com/SEPMFWS422A/time2meet/issues/83): Handy Ansicht für Loginpage
+  - [918f0a1](https://github.com/SEPMFWS422A/time2meet/commit/918f0a14ee71187b98f8550e3002ce11222f47da)
+
+* Ticket [#85](https://github.com/SEPMFWS422A/time2meet/issues/85): Handy Ansicht für die Profilverwalten page
+  - [94db6bf](https://github.com/SEPMFWS422A/time2meet/commit/94db6bf3e593fd5734190cfa3f3967ddeed4cb0e)
+  - [d0018c5](https://github.com/SEPMFWS422A/time2meet/commit/d0018c501928d3adee7dd4b897d20cbd2a5fd236)
+
+* Ticket [#131](https://github.com/SEPMFWS422A/time2meet/issues/131): Post API für Umfrage erstellen
+  - [1826c60](https://github.com/SEPMFWS422A/time2meet/commit/1826c6098600163afa6a194cdc20c0aefa2699e9)
+
+
 
 
 
