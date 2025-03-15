@@ -29,50 +29,56 @@
 
 ### Direkte Commits ohne Ticket-Bezug
 
-* [b82fe1e](https://github.com/SEPMFWS422A/time2meet/commit/b82fe1edbada37239a02e3b08dd9e90f756795a4) Änderungen an dem Layout der Main-Page
+* [b82fe1e](https://github.com/SEPMFWS422A/time2meet/commit/b82fe1edbada37239a02e3b08dd9e90f756795a4) Anteil am Commit: 100% | Änderungen an dem Layout der Main-Page
 
 ### Eigenständig bearbeitete Tickets bzw. Commits im Bereich Software Engineering:
 
 * Ticket [#24](https://github.com/SEPMFWS422A/time2meet/issues/24): Ein Modal-Fenster soll sich öffnen, sodass man Events/Termine in seinem Kalender eintragen kann.
-  - [eb83b02](https://github.com/SEPMFWS422A/time2meet/commit/eb83b0204a73fdf1337087f3c0e1b1d8ce1c4865).
-  - [798c30f](https://github.com/SEPMFWS422A/time2meet/commit/798c30fd6157032b85c05ca13fa1f78ec6f4dca4)
-  - [6faba70](https://github.com/SEPMFWS422A/time2meet/commit/6faba703da6ab69b54f9494276718a7b20bced60)
+  - [eb83b02](https://github.com/SEPMFWS422A/time2meet/commit/eb83b0204a73fdf1337087f3c0e1b1d8ce1c4865) Anteil am Commit: 100%
+  - [798c30f](https://github.com/SEPMFWS422A/time2meet/commit/798c30fd6157032b85c05ca13fa1f78ec6f4dca4) Anteil am Commit: 100%
+  - [6faba70](https://github.com/SEPMFWS422A/time2meet/commit/6faba703da6ab69b54f9494276718a7b20bced60) Anteil am Commit: 100%
 
 * Ticket [#72](https://github.com/SEPMFWS422A/time2meet/issues/72): Breite des Kalenders anpassen.
-  - [b9aeb5d](https://github.com/SEPMFWS422A/time2meet/commit/b9aeb5d1a3dad429a2f12672215cb97c81913a20)
+  - [b9aeb5d](https://github.com/SEPMFWS422A/time2meet/commit/b9aeb5d1a3dad429a2f12672215cb97c81913a20) Anteil am Commit: 100%
 
 * Ticket [#76](https://github.com/SEPMFWS422A/time2meet/issues/76): Profilbild darf nur Bildformate unterstützen
-  - [5dd1363](https://github.com/SEPMFWS422A/time2meet/commit/5dd13639a3bd2200994d4446aa4f70328c1fe7d2)
-  - [74692a9](https://github.com/SEPMFWS422A/time2meet/commit/74692a9fb464c3126358281910c700f3008045e0)
+  - [5dd1363](https://github.com/SEPMFWS422A/time2meet/commit/5dd13639a3bd2200994d4446aa4f70328c1fe7d2) Anteil am Commit: 100%
+  - [74692a9](https://github.com/SEPMFWS422A/time2meet/commit/74692a9fb464c3126358281910c700f3008045e0) Anteil am Commit: 100%
 
 * Ticket [#79](https://github.com/SEPMFWS422A/time2meet/issues/79): Handy Ansicht für die Modale
-  - [c4f588f](https://github.com/SEPMFWS422A/time2meet/commit/c4f588f97678cb8b5095c24411be6e5b4c5602ba)
+  - [c4f588f](https://github.com/SEPMFWS422A/time2meet/commit/c4f588f97678cb8b5095c24411be6e5b4c5602ba) Anteil am Commit: 100%
 
 * Ticket [#83](https://github.com/SEPMFWS422A/time2meet/issues/83): Handy Ansicht für Loginpage
-  - [918f0a1](https://github.com/SEPMFWS422A/time2meet/commit/918f0a14ee71187b98f8550e3002ce11222f47da)
+  - [918f0a1](https://github.com/SEPMFWS422A/time2meet/commit/918f0a14ee71187b98f8550e3002ce11222f47da) Anteil am Commit: 100%
 
 * Ticket [#85](https://github.com/SEPMFWS422A/time2meet/issues/85): Handy Ansicht für die Profilverwalten page
-  - [94db6bf](https://github.com/SEPMFWS422A/time2meet/commit/94db6bf3e593fd5734190cfa3f3967ddeed4cb0e)
-  - [d0018c5](https://github.com/SEPMFWS422A/time2meet/commit/d0018c501928d3adee7dd4b897d20cbd2a5fd236)
+  - [94db6bf](https://github.com/SEPMFWS422A/time2meet/commit/94db6bf3e593fd5734190cfa3f3967ddeed4cb0e) Anteil am Commit: 100%
+  - [d0018c5](https://github.com/SEPMFWS422A/time2meet/commit/d0018c501928d3adee7dd4b897d20cbd2a5fd236) Anteil am Commit: 100%
 
 * Ticket [#131](https://github.com/SEPMFWS422A/time2meet/issues/131): Post API für Umfrage erstellen
-  - [1826c60](https://github.com/SEPMFWS422A/time2meet/commit/1826c6098600163afa6a194cdc20c0aefa2699e9)
+  - [1826c60](https://github.com/SEPMFWS422A/time2meet/commit/1826c6098600163afa6a194cdc20c0aefa2699e9) Anteil am Commit: 100%
 
 * Ticket [#132](https://github.com/SEPMFWS422A/time2meet/issues/132): Anbindungs ans Frontend der Post API für Umfrage erstellen
-  - [f27cd53](https://github.com/SEPMFWS422A/time2meet/commit/f27cd53d8e7e6532dec62ae28af5fdffcda03511)
-  - [70e9a30](https://github.com/SEPMFWS422A/time2meet/commit/70e9a30b5e5c3a6ac8e246034520e2c4e23369a1)
+  - [f27cd53](https://github.com/SEPMFWS422A/time2meet/commit/f27cd53d8e7e6532dec62ae28af5fdffcda03511) Anteil am Commit: 100%
+  - [70e9a30](https://github.com/SEPMFWS422A/time2meet/commit/70e9a30b5e5c3a6ac8e246034520e2c4e23369a1) Anteil am Commit: 100%
 
 
 ### Tickets bzw. Commits an denen ich mit gearbeitet habe:
 
-* Ticket[#6](https://github.com/SEPMFWS422A/time2meet/issues/6): Statischer Kalender #6
-  - [6adc183](https://github.com/SEPMFWS422A/time2meet/commit/6adc18373b2176661c0d32052e0d054e01c0f47b) 33% (Zusammen mit Moe und Finn erstellt)
+* Ticket [#6](https://github.com/SEPMFWS422A/time2meet/issues/6): Statischer Kalender #6
+  - [6adc183](https://github.com/SEPMFWS422A/time2meet/commit/6adc18373b2176661c0d32052e0d054e01c0f47b) Anteil am Commit: 33% (Zusammen mit Moe und Finn erstellt)
 
-* Ticket[#80](https://github.com/SEPMFWS422A/time2meet/issues/80): Handy Ansicht für den Kalender #80
-  - [dbed533](https://github.com/SEPMFWS422A/time2meet/commit/dbed5339e6ce6ad02924072590d6d59d52158a4b)
+* Ticket [#80](https://github.com/SEPMFWS422A/time2meet/issues/80): Handy Ansicht für den Kalender #80
+  - [dbed533](https://github.com/SEPMFWS422A/time2meet/commit/dbed5339e6ce6ad02924072590d6d59d52158a4b) Anteil am Commit: 50% (Zusammen mit Finn gemacht)
 
-* Ticket[#87](https://github.com/SEPMFWS422A/time2meet/issues/87): Umfrage als Nutzer erstellen #87
-  - [d93b631](https://github.com/SEPMFWS422A/time2meet/commit/d93b63162767e92ea98de8b29213f2734fed1783) 33% (Zusammen mit Ileana und Finn erstellt)
+* Ticket [#87](https://github.com/SEPMFWS422A/time2meet/issues/87): Umfrage als Nutzer erstellen #87
+  - [d93b631](https://github.com/SEPMFWS422A/time2meet/commit/d93b63162767e92ea98de8b29213f2734fed1783) Anteil am Commit: 33% (Zusammen mit Ileana und Finn erstellt)
+
+* Ticket [164](https://github.com/SEPMFWS422A/time2meet/issues/164) Refactoring – API-Methoden auslagern und testbar machen (Ticket von Finn und mir)
+  - [ae936b9](https://github.com/SEPMFWS422A/time2meet/commit/ae936b904e8ee901790810405db6d0094027b562) Anteil am Commit: 100%
+  - [0c8a8f1](https://github.com/SEPMFWS422A/time2meet/commit/0c8a8f1411f1db961999b0c5e2ca02693cc91d55) Anteil am Commit: 100%
+  - [c9c81fb](https://github.com/SEPMFWS422A/time2meet/commit/c9c81fb0eafca07f1ddb6b900707434b189e08f9) Anteil am Commit: 100%
+  - [1e4ca51](https://github.com/SEPMFWS422A/time2meet/commit/1e4ca51ca6eef70e81f0476d90a0163633a705f7) Anteil am Commit: 100%
 
 
 
