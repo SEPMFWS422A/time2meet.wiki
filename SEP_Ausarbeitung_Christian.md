@@ -58,6 +58,26 @@
 * Ticket [#131](https://github.com/SEPMFWS422A/time2meet/issues/131): Post API für Umfrage erstellen
   - [1826c60](https://github.com/SEPMFWS422A/time2meet/commit/1826c6098600163afa6a194cdc20c0aefa2699e9)
 
+* Ticket [#132](https://github.com/SEPMFWS422A/time2meet/issues/132): Anbindungs ans Frontend der Post API für Umfrage erstellen
+  - [f27cd53](https://github.com/SEPMFWS422A/time2meet/commit/f27cd53d8e7e6532dec62ae28af5fdffcda03511)
+  - [70e9a30](https://github.com/SEPMFWS422A/time2meet/commit/70e9a30b5e5c3a6ac8e246034520e2c4e23369a1)
+
+
+### Tickets bzw. Commits an denen ich mit gearbeitet habe:
+
+* Ticket[#6](https://github.com/SEPMFWS422A/time2meet/issues/6): Statischer Kalender #6
+  - [6adc183](https://github.com/SEPMFWS422A/time2meet/commit/6adc18373b2176661c0d32052e0d054e01c0f47b) 33% (Zusammen mit Moe und Finn erstellt)
+
+* Ticket[#80](https://github.com/SEPMFWS422A/time2meet/issues/80): Handy Ansicht für den Kalender #80
+  - [dbed533](https://github.com/SEPMFWS422A/time2meet/commit/dbed5339e6ce6ad02924072590d6d59d52158a4b)
+
+* Ticket[#87](https://github.com/SEPMFWS422A/time2meet/issues/87): Umfrage als Nutzer erstellen #87
+  - [d93b631](https://github.com/SEPMFWS422A/time2meet/commit/d93b63162767e92ea98de8b29213f2734fed1783) 33% (Zusammen mit Ileana und Finn erstellt)
+
+
+
+
+
 
 
 
