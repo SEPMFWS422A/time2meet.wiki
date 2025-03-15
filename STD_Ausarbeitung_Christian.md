@@ -63,6 +63,6 @@ Die E2E-Tests überprüfen den gesamten Ablauf zentraler Funktionen aus Sicht de
 * Statischen Kalender Testen e2e [#20](https://github.com/SEPMFWS422A/time2meet/issues/20)  
 Test erfolgreich: Login des Benutzers und Wechsel der Ansichten im Kalender.
 
-* E2E Test for Uploading a Profile Picture [#167](https://github.com/SEPMFWS422A/time2meet/issues/167)
+* E2E Test for Uploading a Profile Picture [#167](https://github.com/SEPMFWS422A/time2meet/issues/167) (Zusammen erstellt mit: Mohamed, Ileana und Finn)  
 Test erfolgreich: Der Benutzer kann sich erfolgreich einloggen, zu den Profileinstellungen navigieren, ein Profilbild hochladen und die Seite wird nach dem Upload korrekt neu geladen.
 
