@@ -10,18 +10,18 @@
 ## Eigene Tickets
 
 1. **Ticket [#68](https://github.com/SEPMFWS422A/time2meet/issues/68):** Anpassung der Projekt-Struktur und mehrere lib-Ordner-Nutzungen und component-Ordner-Nutzungen zu vermeiden.
-   *commits:
+  
 
    - **[6a91dce](https://github.com/SEPMFWS422A/time2meet/commit/6a91dceac498c15cf896efc7daed1d1fde363fb7)**
 
 2. **Ticket [#23](https://github.com/SEPMFWS422A/time2meet/issues/23):** Implementierung eines Modals. welches sich bei Klicken auf ein Event öffnet und die Informationen zu dem spezifischen Event anzeigt.
  
- commits:
+
 
    - **[a8c2359](https://github.com/SEPMFWS422A/time2meet/commit/a8c2359591158c206ed81a71fa3cf4b9e7ac02f2)**
 
 3. **Ticket [#100](https://github.com/SEPMFWS422A/time2meet/issues/100):** Implementierung der Event-API, mit Methoden GET,POST und eventById-Methoden wie, get, put, delete
-   commits:
+
 
    - **[13a92f4](https://github.com/SEPMFWS422A/time2meet/commit/13a92f44b4acf2dfa19283fb1c6968372cd88152)**
    - **[67deebe](https://github.com/SEPMFWS422A/time2meet/commit/67deebe98ff56f4ef421bbfc2956a7283108175e)**
@@ -35,7 +35,7 @@
 
 
 4. **Ticket [#127](https://github.com/SEPMFWS422A/time2meet/issues/127):** Implementierung der Event-Api in den Calendar im Frontend, anzeigen der Events, bearbeiten der Events und löschen der EVents
-   Commits:
+
 
    - **[451ac48](https://github.com/SEPMFWS422A/time2meet/commit/451ac4812a24366c65ee24ee25f23a53614bc8dc)**
    - **[1c5eeaa](https://github.com/SEPMFWS422A/time2meet/commit/1c5eeaa23ae0e7948ee9cd13ba0fff1222c0b1d4)**
