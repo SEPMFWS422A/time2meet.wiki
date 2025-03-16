@@ -71,8 +71,11 @@ Test erfolgreich: Erfolgreiches hochladen eines Profilbilds, Validierungsfehler 
 Die E2E-Tests überprüfen den gesamten Ablauf zentraler Funktionen aus Sicht des Nutzers. Dabei werden verschiedene Interaktionen im System getestet, um sicherzustellen, dass alle Komponenten zusammen fehlerfrei funktionieren.
 
 * Statischen Kalender Testen e2e [#20](https://github.com/SEPMFWS422A/time2meet/issues/20) (Zusammen erstellt mit: Mohamed, Ileana und Finn)  
+  - Commit: [f22e18c](https://github.com/SEPMFWS422A/time2meet/commit/f22e18c9e77c462b940ccf5f776ec5d1ef77bdc2), Anteil am Commit: 25% | Wechseln der Ansichten
+  - Commit: [4bf693b](https://github.com/SEPMFWS422A/time2meet/commit/4bf693bd7f207142110ea60fc0693fc7e53819ec), Anteil am Commit: 100% | Login des Benutzers
 Test erfolgreich: Login des Benutzers und Wechsel der Ansichten im Kalender.
 
 * E2E Test for Uploading a Profile Picture [#167](https://github.com/SEPMFWS422A/time2meet/issues/167) 
+  - Commit: [b09668a](https://github.com/SEPMFWS422A/time2meet/commit/b09668a4246c0878113973351faf73a22d77ac40), Anteil am Commit: 100%
 Test erfolgreich: Der Benutzer kann sich erfolgreich einloggen, zu den Profileinstellungen navigieren, ein Profilbild hochladen und die Seite wird nach dem Upload korrekt neu geladen.
 
