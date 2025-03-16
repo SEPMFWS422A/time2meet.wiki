@@ -1,3 +1,18 @@
+# Projektmanagement und Zusammenarbeit:
+
+- Teilnahme an Weekly Meeting, bei denen wichtige Themen wie technische Herausforderungen und Kundenanforderungen besprochen wurden. Ich habe aktiv zur Diskussion beigertragen, indem ich technische Lösungen für Probleme vorgeschlagen und offene Fragen zu Anforderungen geklärt.
+- Beteiligung an Kunden-Review Terminen. Basierend auf dem Kundenfeedback habe ich Anpassungen an bestehenden Features vorgenommen.
+- Teilnahme an Retrospektive Meeting am 05.03.2025: Während der Retrospektiven habe ich mit meine Kommilitonen Herausforderungen aus dem letzten Sprint analysiert, Verbesserungsvorschläge eingebracht und gemeinsam mit dem Team maßnahmen zur Prozessoptimierung definiert.
+- Nutzung von Github zur Verwaltung von Aufgaben: Ich habe Tickets in unserem Github Repository erstellt und bearbeitet, um den Entwicklungsprozess strukturiert zu halten. Zudem habe ich den Status von Aufgaben regelmäßig aktualisiert und durch aktive Zusammenarbeit und Diskussionen in Team Meetings sichergestellt, dass die Anforderungen realistish umsetzbar sind.
+
+# Teilnahme am Workshop: Führung, Feedback und Verhandlung
+
+Ich habe an dem Workshop am 26.02.2025 teilgenommen, der sich mit Führungskompetenzen, effektivem Feedback nach der Kim-Scott_Methode und Verhandlungstechniken beschäftigte.
+
+- Führung: Ich habe gelernt, wie man als Entwickler nicht nur technische, sondern auch zwischenmenschliche Verantwortung übernimmt, um effektiver mit Teammitgliedern und Stakeholdern zu kommunizieren.
+- Feedback: Der Schwerpunkt lag auf Radical Candor, einer Methode für ehrliches, aber empathisches Feedback. Ich habe durch Simulationen Techniken erlernt, um konstruktive Kritik zu geben und anzunehmen, ohne die zwischenmenschliche Beziehung zu belasten.
+- Verhandlung: Im Workshop wurden Strategien für erfolgreiche Verhandlungen in Proekten und im Arbeitsalltag vermittelt, zum Beispiel das Finden von Win-Win Lösung und das ordentlich kommunizieren.
+
 # Entwicklung und Technische Beiträge:
 
 ## Eigene Tickets
