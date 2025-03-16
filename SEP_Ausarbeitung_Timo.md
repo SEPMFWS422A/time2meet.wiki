@@ -10,6 +10,7 @@
 ## Eigene Tickets
 
 1. **Ticket [#68](https://github.com/SEPMFWS422A/time2meet/issues/68):** Anpassung der Projekt-Struktur und mehrere lib-Ordner-Nutzungen und component-Ordner-Nutzungen zu vermeiden
+   commits:
 
    - **[6a91dce](https://github.com/SEPMFWS422A/time2meet/commit/6a91dceac498c15cf896efc7daed1d1fde363fb7)**
 
@@ -45,4 +46,15 @@
 
 ## Kollaborative Tickets
 
+1. **Ticket [#6](https://github.com/SEPMFWS422A/time2meet/issues/6):** Erstellen eines statischen Kalendars.
+
+Beteiligung: 16,67%  
+
+
+
+2. **Ticket [#23](https://github.com/SEPMFWS422A/time2meet/issues/23):** Implementierung eines Modals. welches sich bei Klicken auf ein Event öffnet und die Informationen zu dem spezifischen Event anzeigt.
+ 
+ commits:
+
+   - **[a8c2359](https://github.com/SEPMFWS422A/time2meet/commit/a8c2359591158c206ed81a71fa3cf4b9e7ac02f2)**
 ## Direkte Commits ohne Ticket-Bezug
