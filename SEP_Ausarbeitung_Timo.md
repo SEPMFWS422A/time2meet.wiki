@@ -25,78 +25,67 @@
 * Integrationstest für POST /api/surveys erstellen [#171](https://github.com/SEPMFWS422A/time2meet/issues/171)
 * Integrationstest für POST /api/user/[id]/uploadProfilePic erstellen [#178](https://github.com/SEPMFWS422A/time2meet/issues/178)
 
-## Technische Beiträge:
+# Entwicklung und Technische Beiträge:
 
-### Direkte Commits ohne Ticket-Bezug
+## Eigene Tickets
 
-* [b82fe1e](https://github.com/SEPMFWS422A/time2meet/commit/b82fe1edbada37239a02e3b08dd9e90f756795a4) Anteil am Commit: 100% | Änderungen an dem Layout der Main-Page
+1. **Ticket [#104](https://github.com/SEPMFWS422A/time2meet/issues/104):** Implementierung von API-Endpunkten zur Verwaltung von Gruppen, einschließlich Abruf der Gruppendaten, Erstellung neuer Gruppen, Aktualisierung von Gruppendetails, Hinzufügen von Mitgliedern sowie der Vergabe und Verwaltung von Administratorrechten.
+   Commits:
 
-### Eigenständig bearbeitete Tickets bzw. Commits im Bereich Software Engineering:
+   - **[ba6101b](https://github.com/SEPMFWS422A/time2meet/commit/ba6101bd0c5dd77201bd689bde14fdacaec5d924):** Implementierung group API Endpunkt.
+   - **[1cf1faf](https://github.com/SEPMFWS422A/time2meet/commit/1cf1fafa68477f188865f5bda4b3f77f34154c17):** Überarbeitung des Codes basierend auf Review Feedback.
+   - **[540ea4c](https://github.com/SEPMFWS422A/time2meet/commit/540ea4c9b9517585b3567474fdf0560efb94bd44)** und **[7d56e80](https://github.com/SEPMFWS422A/time2meet/commit/7d56e8073c5e3b90b6e70c44a1dafc4c4523644e):** Aktualisierung von Datei 'src/app/api/groups/[id]/route.ts'.
+   - **[7d56e80](https://github.com/SEPMFWS422A/time2meet/commit/7d56e8073c5e3b90b6e70c44a1dafc4c4523644e):** Weitere Aktualisierung von Datei 'src/app/api/groups/[id]/route.ts'.
 
-* Ticket [#24](https://github.com/SEPMFWS422A/time2meet/issues/24): Ein Modal-Fenster soll sich öffnen, sodass man Events/Termine in seinem Kalender eintragen kann.
-  - [eb83b02](https://github.com/SEPMFWS422A/time2meet/commit/eb83b0204a73fdf1337087f3c0e1b1d8ce1c4865) Anteil am Commit: 100%
-  - [798c30f](https://github.com/SEPMFWS422A/time2meet/commit/798c30fd6157032b85c05ca13fa1f78ec6f4dca4) Anteil am Commit: 100%
-  - [6faba70](https://github.com/SEPMFWS422A/time2meet/commit/6faba703da6ab69b54f9494276718a7b20bced60) Anteil am Commit: 100%
+2. **Ticket [#49](https://github.com/SEPMFWS422A/time2meet/issues/49):** Implementierung einer Login Seite, die Nutzern eine intuitive und funktionale Möglichkeit bietet, sich in der Anwendung anzumelden. Verwendung der **shadcn/UI Library** für UI Komponenten wie Input Felder, Labels und Button.
+   commits:
 
-* Ticket [#72](https://github.com/SEPMFWS422A/time2meet/issues/72): Breite des Kalenders anpassen.
-  - [b9aeb5d](https://github.com/SEPMFWS422A/time2meet/commit/b9aeb5d1a3dad429a2f12672215cb97c81913a20) Anteil am Commit: 100%
+   - **[bd0a94c](https://github.com/SEPMFWS422A/time2meet/commit/bd0a94c9c457a4e676069c97936081c75dd7941b)**
 
-* Ticket [#76](https://github.com/SEPMFWS422A/time2meet/issues/76): Profilbild darf nur Bildformate unterstützen
-  - [5dd1363](https://github.com/SEPMFWS422A/time2meet/commit/5dd13639a3bd2200994d4446aa4f70328c1fe7d2) Anteil am Commit: 100%
-  - [74692a9](https://github.com/SEPMFWS422A/time2meet/commit/74692a9fb464c3126358281910c700f3008045e0) Anteil am Commit: 100%
+3. **Ticket [#50](https://github.com/SEPMFWS422A/time2meet/issues/50):** Implementierung einer Registrierungsseite, die es neuen Nutzern ermöglicht, ein Konto zu erstellen.
+   commits:
 
-* Ticket [#79](https://github.com/SEPMFWS422A/time2meet/issues/79): Handy Ansicht für die Modale
-  - [c4f588f](https://github.com/SEPMFWS422A/time2meet/commit/c4f588f97678cb8b5095c24411be6e5b4c5602ba) Anteil am Commit: 100%
+   - **[e5a7aab](https://github.com/SEPMFWS422A/time2meet/commit/e5a7aab4e2fc904aa544d0b95ec49e72a4f57d95)**
 
-* Ticket [#83](https://github.com/SEPMFWS422A/time2meet/issues/83): Handy Ansicht für Loginpage
-  - [918f0a1](https://github.com/SEPMFWS422A/time2meet/commit/918f0a14ee71187b98f8550e3002ce11222f47da) Anteil am Commit: 100%
+4. **Ticket [#54](https://github.com/SEPMFWS422A/time2meet/issues/54):** Implementierung der Backend Logik für die Login Seite, um Benutzeranmeldungen zu verarbeiten. Der Fokus lag auf der Validierung von Benutzeranmeldedaten sowie einer sicheren und effizienten Fehlerbehandlung basierend auf statische Users Daten. Das Ziel hier war es, eine MVP zu entwickeln um die in dem ersten Kundentermin zu präsentieren.
+   Commits:
 
-* Ticket [#85](https://github.com/SEPMFWS422A/time2meet/issues/85): Handy Ansicht für die Profilverwalten page
-  - [94db6bf](https://github.com/SEPMFWS422A/time2meet/commit/94db6bf3e593fd5734190cfa3f3967ddeed4cb0e) Anteil am Commit: 100%
-  - [d0018c5](https://github.com/SEPMFWS422A/time2meet/commit/d0018c501928d3adee7dd4b897d20cbd2a5fd236) Anteil am Commit: 100%
+   - **[f57c403](https://github.com/SEPMFWS422A/time2meet/commit/f57c403132e3c8ed164b0c5a2e90c47a55a41994)**
 
-* Ticket [#131](https://github.com/SEPMFWS422A/time2meet/issues/131): Post API für Umfrage erstellen
-  - [1826c60](https://github.com/SEPMFWS422A/time2meet/commit/1826c6098600163afa6a194cdc20c0aefa2699e9) Anteil am Commit: 100%
+5. **Ticket [#55](https://github.com/SEPMFWS422A/time2meet/issues/55):** Implemetierung der Backend Logik für die Registrierungsseite, um neue Benutzer zu validieren und zu registrieren. Der Fokus lag auf der Datenvalidierung, Fehlerbehandlung und Speicherung der Benutzerdaten in dem users.json Datei. Wie bei Ticket #54 wurde diese Ticket implementiert für MVP.
+   Commits:
 
-* Ticket [#132](https://github.com/SEPMFWS422A/time2meet/issues/132): Anbindungs ans Frontend der Post API für Umfrage erstellen
-  - [f27cd53](https://github.com/SEPMFWS422A/time2meet/commit/f27cd53d8e7e6532dec62ae28af5fdffcda03511) Anteil am Commit: 100%
-  - [70e9a30](https://github.com/SEPMFWS422A/time2meet/commit/70e9a30b5e5c3a6ac8e246034520e2c4e23369a1) Anteil am Commit: 100%
+   - **[0ee97e8](https://github.com/SEPMFWS422A/time2meet/commit/0ee97e86ecd6618fb1edd3723561d8b9aa1b707f)**
 
+6. **Ticket [#71](https://github.com/SEPMFWS422A/time2meet/issues/71):** Behebung eines Darstellungsfehlers im Kalender, bei dem Zeilenumbrüche in den Event Beschreibungen nicht korrekt angezeigt wurden. Zusätzlich wurden kleinere Anpassungen an der Darstellung von Events vorgenommen, um zwischen ganztägige und zeitbasierte Events zu unterscheiden.
+   Commits:
 
-### Tickets bzw. Commits an denen ich mit gearbeitet habe:
+   - **[df2cda5](https://github.com/SEPMFWS422A/time2meet/commit/df2cda511900895afb03589b07250c4ab8fd635d)**
 
-* Ticket [#6](https://github.com/SEPMFWS422A/time2meet/issues/6): Statischer Kalender #6
-  - [6adc183](https://github.com/SEPMFWS422A/time2meet/commit/6adc18373b2176661c0d32052e0d054e01c0f47b) Anteil am Commit: 33% (Zusammen mit Moe und Finn erstellt)
+7. **Ticket [#77](https://github.com/SEPMFWS422A/time2meet/issues/77):** Nach Rückmeldung des Kunden im ersten Review Termin wurde die Farbe für zeitdefinierte Events angepasst, um die visuelle Erfahrung zu verbessern. Statt der bisherigen Farbe sollten diese Events in Magenta Farbe dargestellt werden.
+   Commits:
 
-* Ticket [#80](https://github.com/SEPMFWS422A/time2meet/issues/80): Handy Ansicht für den Kalender #80
-  - [dbed533](https://github.com/SEPMFWS422A/time2meet/commit/dbed5339e6ce6ad02924072590d6d59d52158a4b) Anteil am Commit: 50% (Zusammen mit Finn gemacht)
+   - **[05a8484](https://github.com/SEPMFWS422A/time2meet/commit/05a8484e254a6fdee15884cc03f3ef658fff3ba3)**
 
-* Ticket [#87](https://github.com/SEPMFWS422A/time2meet/issues/87): Umfrage als Nutzer erstellen #87
-  - [d93b631](https://github.com/SEPMFWS422A/time2meet/commit/d93b63162767e92ea98de8b29213f2734fed1783) Anteil am Commit: 33% (Zusammen mit Ileana und Finn erstellt)
+8. **Ticket [#122](https://github.com/SEPMFWS422A/time2meet/issues/122):** Integration der Group API Endpoints in die Gruppenliste Ansicht, um Nutzern eine dynamische und interaktive Anzeige ihrer Gruppen zu ermöglichen. Dabei wurden Funktionen zur Gruppenerstellung, Favoritenverwaltung und Filterung umgesetzt.
+   Commits:
 
-* Ticket [164](https://github.com/SEPMFWS422A/time2meet/issues/164) Refactoring – API-Methoden auslagern und testbar machen (Ticket von Finn und mir)
-  - [ae936b9](https://github.com/SEPMFWS422A/time2meet/commit/ae936b904e8ee901790810405db6d0094027b562) Anteil am Commit: 100%
-  - [0c8a8f1](https://github.com/SEPMFWS422A/time2meet/commit/0c8a8f1411f1db961999b0c5e2ca02693cc91d55) Anteil am Commit: 100%
-  - [c9c81fb](https://github.com/SEPMFWS422A/time2meet/commit/c9c81fb0eafca07f1ddb6b900707434b189e08f9) Anteil am Commit: 100%
-  - [1e4ca51](https://github.com/SEPMFWS422A/time2meet/commit/1e4ca51ca6eef70e81f0476d90a0163633a705f7) Anteil am Commit: 100%
+   - **[d74d7b6](https://github.com/SEPMFWS422A/time2meet/commit/d74d7b6f81a7847fffce8dccfef8781a22ffbb9c):** Implementierung der Group API in die Gruppenlise Ansicht.
+   - **[d97bef3](https://github.com/SEPMFWS422A/time2meet/commit/d97bef3c7a9823f8d1245b38d1a4a00651ca0f19):** Fehlerbehebungen und Verbesserungen umgesetzt.
 
+9. **Ticket [#135](https://github.com/SEPMFWS422A/time2meet/issues/135):** Implementierung einer API zur Speicherung von Umfrageantworten, damit Teilnehmer ihre Antworten abgeben können und diese korrekt in der Datenbank gespeichert werden.
+   Commits:
 
+   - **[8406cee](https://github.com/SEPMFWS422A/time2meet/commit/8406ceee14ab11e8a2642cd618dc9ef1690278da)**
 
+10. **Ticket [#109](https://github.com/SEPMFWS422A/time2meet/issues/109):** Implementierung einer vollständigen Authentifizierungslogik mit Registrierung, Login und Logout. Die Authentifizierung erfolgt über JWT-Tokens mit sicherer Speicherung und Validierung.
+    Commits:
 
+    - **[e1574bb](https://github.com/SEPMFWS422A/time2meet/commit/e1574bb1621cbf09a43c7398fca2981ec473412f)**
 
+## Kollaborative Tickets
 
-
-
-
-
-
-
-
-
-
-
-
-
+## Direkte Commits ohne Ticket-Bezug
 
 
 
