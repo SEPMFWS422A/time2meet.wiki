@@ -15,7 +15,7 @@ Um die Stabilität und Funktionalität einzelner Komponenten sicherzustellen, wu
 1. **Ticket [#162](https://github.com/SEPMFWS422A/time2meet/issues/162):** Unit-Tests für Event-API GET, POST
 - **[a0aeb34](https://github.com/SEPMFWS422A/time2meet/commit/a0aeb342c235488fd9faca15c504b462d4faa301)**
 
-2. **Ticket [#163](https://github.com/SEPMFWS422A/time2meet/issues/163):** Anpassung der Projekt-Struktur und mehrere lib-Ordner-Nutzungen und component-Ordner-Nutzungen zu vermeiden. 
+2. **Ticket [#163](https://github.com/SEPMFWS422A/time2meet/issues/163):** Unit-Tests für eventById-API, GET, PUT, POST
 - **[9e26249](https://github.com/SEPMFWS422A/time2meet/commit/9e262493d1502f091c3148ca5ff2469d94b2089c)**
 - **[f500f69](https://github.com/SEPMFWS422A/time2meet/commit/f500f69ac0efbd525714bcfb393edd98918d9fc1)**
 
