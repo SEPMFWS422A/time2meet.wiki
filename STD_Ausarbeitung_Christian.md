@@ -46,6 +46,9 @@ Test erfolgreich: Überprüfung der Authentifizierung mit gültigen und ungülti
 * Unit Test for SurveyHelper Method [#166](https://github.com/SEPMFWS422A/time2meet/issues/166)  
 Test erfolgreich: Überprüfung der Funktionalitäten wie z. B. das Zusammenfügen der Eingaben oder das Formatieren von Eingaben
 
+* Unit-Tests für die Post-Methoden von Upload A 'ProfilePicture' und 'Post a Survey' im Frontend. Der commit wurde im Ticket [#164](https://github.com/SEPMFWS422A/time2meet/issues/164) gemacht.
+  - [1e4ca51](https://github.com/SEPMFWS422A/time2meet/commit/1e4ca51ca6eef70e81f0476d90a0163633a705f7) | Unit-Tests für die Post-Methoden von 'Upload A ProfilePicture' und 'Post a Survey' im Frontend hinzugefügt.
+
 ## Integration Tests
 
 Zur Sicherstellung der korrekten Zusammenarbeit verschiedener Module und Komponenten wurden mehrere Integration-Tests durchgeführt. Nachfolgend eine Übersicht der durchgeführten Tests:
