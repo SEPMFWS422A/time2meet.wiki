@@ -37,17 +37,21 @@ Review abgeschlossen: Überprüfung der Implementierung auf Funktionalität und 
 
 Um die Stabilität und Funktionalität einzelner Komponenten sicherzustellen, wurden verschiedene Unit-Tests implementiert und überprüft. Nachfolgend eine Übersicht der durchgeführten Tests:
 
-* Unit Test für den POST Survey Endpoint [#153](https://github.com/SEPMFWS422A/time2meet/issues/153)  
+* Unit Test für den POST Survey Endpoint [#153](https://github.com/SEPMFWS422A/time2meet/issues/153)
+  - Commit: [342803d](https://github.com/SEPMFWS422A/time2meet/commit/342803deff848137b0422607836661853bff1af1), Anteil am Commit: 100%  
 Test erfolgreich: Überprüfung der Authentifizierung mit gültigen und ungültigen Anmeldeinformationen, Validierung der Eingaben sowie das Entfernen von Duplikaten und das Hinzufügen des Erstellers bei den Teilnehmenden.
 
-* Unit Tests for Profile Picture Upload [#160](https://github.com/SEPMFWS422A/time2meet/issues/160)  
-Test erfolgreich: Überprüfung der Authentifizierung mit gültigen und ungültigen Anmeldeinformationen, Validierung der Eingaben.
+* Unit Tests for Profile Picture Upload [#160](https://github.com/SEPMFWS422A/time2meet/issues/160)
+  - Commit: [2aa69a1](https://github.com/SEPMFWS422A/time2meet/commit/2aa69a1857cf139d32c4744a68ea1c5aeb6c2e29), Anteil am Commit: 100%  
+  - Commit: [c900e59](https://github.com/SEPMFWS422A/time2meet/commit/c900e59760b06621a69f32c3f85843540f527db6), Anteil am Commit: 100%  
+Test erfolgreich: Hochladen eines Bildes, Überprüfung der Authentifizierung mit gültigen und ungültigen Anmeldeinformationen, Validierung der Eingaben.
 
 * Unit Test for SurveyHelper Method [#166](https://github.com/SEPMFWS422A/time2meet/issues/166)  
+  - Commit: [8d56911](https://github.com/SEPMFWS422A/time2meet/commit/8d56911146a7d69c998841527962d64dfc6e6588), Anteil am Commit: 100%  
 Test erfolgreich: Überprüfung der Funktionalitäten wie z. B. das Zusammenfügen der Eingaben oder das Formatieren von Eingaben
 
 * Unit-Tests für die Post-Methoden von Upload A 'ProfilePicture' und 'Post a Survey' im Frontend. Der commit wurde im Ticket [#164](https://github.com/SEPMFWS422A/time2meet/issues/164) gemacht.
-  - [1e4ca51](https://github.com/SEPMFWS422A/time2meet/commit/1e4ca51ca6eef70e81f0476d90a0163633a705f7) | Unit-Tests für die Post-Methoden von 'Upload A ProfilePicture' und 'Post a Survey' im Frontend hinzugefügt.
+  - [1e4ca51](https://github.com/SEPMFWS422A/time2meet/commit/1e4ca51ca6eef70e81f0476d90a0163633a705f7), Anteil am Commit: 100%  | Unit-Tests für die Post-Methoden von 'Upload A ProfilePicture' und 'Post a Survey' im Frontend hinzugefügt.
 
 ## Integration Tests
 
