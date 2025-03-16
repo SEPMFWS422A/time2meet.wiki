@@ -9,8 +9,8 @@
 
 ## Eigene Tickets
 
-1. **Ticket [#68](https://github.com/SEPMFWS422A/time2meet/issues/68):** Anpassung der Projekt-Struktur und mehrere lib-Ordner-Nutzungen und component-Ordner-Nutzungen zu vermeiden
-   commits:
+1. **Ticket [#68](https://github.com/SEPMFWS422A/time2meet/issues/68):** Anpassung der Projekt-Struktur und mehrere lib-Ordner-Nutzungen und component-Ordner-Nutzungen zu vermeiden.
+   *commits:
 
    - **[6a91dce](https://github.com/SEPMFWS422A/time2meet/commit/6a91dceac498c15cf896efc7daed1d1fde363fb7)**
 
