@@ -4,6 +4,8 @@
 * Aktive Teilnahme an wöchentlichen Teammeetings. Dabei habe ich meine Aufgaben und Fortschritte präsentiert, Unterstützung bei Kollegen angeboten, mich regelmäßig mit dem Team abgestimmt sowie konstruktive Ideen und Lösungsvorschläge eingebracht.
 * Teilnahme an Kundengesprächen zur Produktbewertung. Auf Grundlage des Kundenfeedbacks habe ich bestehende Funktionen angepasst und optimiert.
 * Verwendung von GitHub zur Aufgabenverwaltung: Ich habe Tickets im GitHub-Repository erstellt, bearbeitet und deren Status regelmäßig aktualisiert, um den Entwicklungsprozess transparent und strukturiert zu gestalten.
+* Pair Programming und Zusammenarbeit:
+Ich war regelmäßig beim Pair Programming dabei. Durch das gemeinsame Arbeiten an Code habe ich nicht nur meine eigenen Fähigkeiten verbessert, sondern auch aktiv zur Lösungsfindung beigetragen. Dabei habe ich Best Practices geteilt, Bugs behoben und alternative Lösungsansätze diskutiert. Der enge Austausch hat dazu beigetragen, die Codequalität zu verbessern und den Entwicklungsprozess effizienter zu gestalten.
 
 ### Von mir Erstellten Tickets im Projekt:
 * Statischen Kalender Testen e2e [#20](https://github.com/SEPMFWS422A/time2meet/issues/20)
