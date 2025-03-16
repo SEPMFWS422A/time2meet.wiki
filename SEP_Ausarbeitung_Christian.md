@@ -77,7 +77,6 @@
   - [ae936b9](https://github.com/SEPMFWS422A/time2meet/commit/ae936b904e8ee901790810405db6d0094027b562) Anteil am Commit: 100% | Die Post Survey-Methode wurde gekapselt, ein neuer Ordner wurde erstellt, neue Schnittstelle für das Umfrage-Posting
   - [0c8a8f1](https://github.com/SEPMFWS422A/time2meet/commit/0c8a8f1411f1db961999b0c5e2ca02693cc91d55) Anteil am Commit: 100% | Ordner und Dateien für die Post Survey-Methode aktualisieren
   - [c9c81fb](https://github.com/SEPMFWS422A/time2meet/commit/c9c81fb0eafca07f1ddb6b900707434b189e08f9) Anteil am Commit: 100% | Die Post Profile Picture-Methode wurde gekapselt, Ein neuer Ordner wurde erstellt, Ordner und Dateien für die Post Survey-Methode aktualisiert, Cypress E2E-Test angepasst
-  - [1e4ca51](https://github.com/SEPMFWS422A/time2meet/commit/1e4ca51ca6eef70e81f0476d90a0163633a705f7) Anteil am Commit: 100% | Unittests für die Frontend-Logik von Post Profile Picture und Post Survey hinzugefügt
 
 
 
