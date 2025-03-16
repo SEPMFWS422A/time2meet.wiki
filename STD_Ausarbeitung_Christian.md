@@ -57,10 +57,13 @@ Test erfolgreich: Überprüfung der Funktionalitäten wie z. B. das Zusammenfüg
 
 Zur Sicherstellung der korrekten Zusammenarbeit verschiedener Module und Komponenten wurden mehrere Integration-Tests durchgeführt. Nachfolgend eine Übersicht der durchgeführten Tests:
 
-* Integrationstest für POST /api/surveys erstellen [#171](https://github.com/SEPMFWS422A/time2meet/issues/171) (Backend ↔ Datenbank)     
+* Integrationstest für POST /api/surveys erstellen [#171](https://github.com/SEPMFWS422A/time2meet/issues/171) (Backend ↔ Datenbank)  
+  - Commit: [1c43c6d](https://github.com/SEPMFWS422A/time2meet/commit/1c43c6d48378f1b71e6a8f14864fa96212ab9e06), Anteil am Commit: 100%      
 Test erfolgreich: Erfolgreiche Erstellung einer Umfrage, Validierungsfehler bei fehlerhaften Daten, Fehler bei fehlender Benutzer-ID 
 
-* Integrationstest für POST /api/user/[id]/uploadProfilePic erstellen [#178](https://github.com/SEPMFWS422A/time2meet/issues/178) (Backend ↔ Datenbank)     
+* Integrationstest für POST /api/user/[id]/uploadProfilePic erstellen [#178](https://github.com/SEPMFWS422A/time2meet/issues/178) (Backend ↔ Datenbank)
+  - Commit: [fb90df1](https://github.com/SEPMFWS422A/time2meet/commit/fb90df102c0d655549a37dd34041053459ff9abb), Anteil am Commit: 100% 
+  - Commit: [582dd96](https://github.com/SEPMFWS422A/time2meet/commit/582dd96808c3959ef0828bb26cb09ab0cd862d85), Anteil am Commit: 100%       
 Test erfolgreich: Erfolgreiches hochladen eines Profilbilds, Validierungsfehler bei fehlerhaften Daten, Fehler bei fehlender Benutzer-ID 
 
 ## End-to-End Tests
