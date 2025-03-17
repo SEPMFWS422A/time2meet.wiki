@@ -4,29 +4,29 @@
 * Ich habe aktiv an den Kundenmeetings teilgenommen und sichergestellt, dass alle relevanten neuen Features der App präsentiert wurden. Dabei habe ich Notizen zu den Kundenanforderungen gemacht und diese in Form von Tickets in GitHub dokumentiert. Von Meeting zu Meeting habe ich wertvolle Erkenntnisse gesammelt, darunter die Bedeutung einer interaktiven Produktvorstellung, bei der der Kunde parallel zur Präsentation selbst mit der App arbeiten kann – ähnlich einem Tutorial. Zudem habe ich mich schrittweise mit der Net Promoter Score (NPS) Methode vertraut gemacht, um strukturiertes Feedback einzuholen. Nachdem ich die Methode besser verstanden hatte, habe ich sie in den Meetings aktiv eingesetzt, um gezieltes Kundenfeedback zu erhalten und Verbesserungspotenziale abzuleiten. Kundenwünsche habe ich aufgenommen und versucht, diese bis zum nächsten Meeting umzusetzen.
 
 ## Von mir erstelle Tickets:
-* Ticket [#105] (https://github.com/SEPMFWS422A/time2meet/issues/105): ListView generisch umprogrammieren und als TabView umbenennen
-* Ticket [#112] (https://github.com/SEPMFWS422A/time2meet/issues/112): Ansichts Button
-* Ticket [#114] (https://github.com/SEPMFWS422A/time2meet/issues/114): 3 Tage Ansicht
-* Ticket [#125] (https://github.com/SEPMFWS422A/time2meet/issues/125): E2E Tests für die Gruppenliste
-* Ticket [#143] (https://github.com/SEPMFWS422A/time2meet/issues/143): Modal für Umfrage-Teilnahme
-* Ticket [#144] (https://github.com/SEPMFWS422A/time2meet/issues/144): Listen für selbst erstellte & erhaltene Umfragen
-* Ticket [#145] (https://github.com/SEPMFWS422A/time2meet/issues/145): Weitere Buttons an den Umfrage-Listen hinzufügen
-* Ticket [#146] (https://github.com/SEPMFWS422A/time2meet/issues/146): Umfrage löschen Button
-* Ticket [#147] (https://github.com/SEPMFWS422A/time2meet/issues/147): Umfrage Bearbeiten Button
-* Ticket [#148] (https://github.com/SEPMFWS422A/time2meet/issues/148): Umfrage Ergebnisse Anzeigen Button
-* Ticket [#150] (https://github.com/SEPMFWS422A/time2meet/issues/150): Gruppenliste alphabetisch nach Gruppenname sortieren
-* Ticket [#151] (https://github.com/SEPMFWS422A/time2meet/issues/151):'use client' ausbessern
-* Ticket [#154] (https://github.com/SEPMFWS422A/time2meet/issues/154): E2E Tests für Umfrageliste
-* Ticket [#164] (https://github.com/SEPMFWS422A/time2meet/issues/164): Refactoring - API-Methoden auslagern und testbar machen
-* Ticket [#182] (https://github.com/SEPMFWS422A/time2meet/issues/182): Integrationstest für DELETE Survey
-* Ticket [#183] (https://github.com/SEPMFWS422A/time2meet/issues/183): Unit Test fetchSurvey Methode
-* Ticket [#184] (https://github.com/SEPMFWS422A/time2meet/issues/184): Unit Test grouplist komponente
-* Ticket [#186] (https://github.com/SEPMFWS422A/time2meet/issues/186): Cypress E2E Test Surveylist und Survey ertsellen
-* Ticket [#187] (https://github.com/SEPMFWS422A/time2meet/issues/187): Frontend component grouplist unit test
+* Ticket [#105](https://github.com/SEPMFWS422A/time2meet/issues/105): ListView generisch umprogrammieren und als TabView umbenennen
+* Ticket [#112](https://github.com/SEPMFWS422A/time2meet/issues/112): Ansichts Button
+* Ticket [#114](https://github.com/SEPMFWS422A/time2meet/issues/114): 3 Tage Ansicht
+* Ticket [#125](https://github.com/SEPMFWS422A/time2meet/issues/125): E2E Tests für die Gruppenliste
+* Ticket [#143](https://github.com/SEPMFWS422A/time2meet/issues/143): Modal für Umfrage-Teilnahme
+* Ticket [#144](https://github.com/SEPMFWS422A/time2meet/issues/144): Listen für selbst erstellte & erhaltene Umfragen
+* Ticket [#145](https://github.com/SEPMFWS422A/time2meet/issues/145): Weitere Buttons an den Umfrage-Listen hinzufügen
+* Ticket [#146](https://github.com/SEPMFWS422A/time2meet/issues/146): Umfrage löschen Button
+* Ticket [#147](https://github.com/SEPMFWS422A/time2meet/issues/147): Umfrage Bearbeiten Button
+* Ticket [#148](https://github.com/SEPMFWS422A/time2meet/issues/148): Umfrage Ergebnisse Anzeigen Button
+* Ticket [#150](https://github.com/SEPMFWS422A/time2meet/issues/150): Gruppenliste alphabetisch nach Gruppenname sortieren
+* Ticket [#151](https://github.com/SEPMFWS422A/time2meet/issues/151):'use client' ausbessern
+* Ticket [#154](https://github.com/SEPMFWS422A/time2meet/issues/154): E2E Tests für Umfrageliste
+* Ticket [#164](https://github.com/SEPMFWS422A/time2meet/issues/164): Refactoring - API-Methoden auslagern und testbar machen
+* Ticket [#182](https://github.com/SEPMFWS422A/time2meet/issues/182): Integrationstest für DELETE Survey
+* Ticket [#183](https://github.com/SEPMFWS422A/time2meet/issues/183): Unit Test fetchSurvey Methode
+* Ticket [#184](https://github.com/SEPMFWS422A/time2meet/issues/184): Unit Test grouplist komponente
+* Ticket [#186](https://github.com/SEPMFWS422A/time2meet/issues/186): Cypress E2E Test Surveylist und Survey ertsellen
+* Ticket [#187](https://github.com/SEPMFWS422A/time2meet/issues/187): Frontend component grouplist unit test
 
 # Technische Beiträge
 ## Direkte Commits ohne Tickets
-* 87aa90cc0aa9bc056b40cc8f741ac0ae4df8ba17 Anteil am Commit: 100% | Navbar in Layout gepackt und in Komponenten herausgenommen, sodass die Navbar nicht unnötig öfters aufgerufen wird.
+* [87aa90c](https://github.com/SEPMFWS422A/time2meet/commit/87aa90cc0aa9bc056b40cc8f741ac0ae4df8ba17) Anteil am Commit: 100% | Navbar in Layout gepackt und in Komponenten herausgenommen, sodass die Navbar nicht unnötig öfters aufgerufen wird.
 * c75b37465ccbbd550c11ec9ddda3309482878264 Anteil am Commit: 100% | Erstes Design für die Gruppenliste
 * b22fed7b2a0aac809d6d552192de27962e9aab27 Anteil am Commit: 100% | Freundesliste aus der Navbar genommen, weil die Liste in der Homepage angezeigt wird.
 * 744cab14d2ec4d0d476791d783ccc9b0ed13f903 Anteil am Commit: 100% | Create Survey Komponente Design & Formular ausgebessert
@@ -40,8 +40,8 @@
 * 83adf5034fee1cc6e77c13412491c3f7ce46517b Anteil am Commit: 100% | Ich habe die Funktion implementiert, dass die Freundesliste automatisch aktualisiert wird, sobald ein neuer Freund hinzugefügt wird. Dadurch wird der Prozess für den Nutzer nahtloser und die Änderungen sind sofort sichtbar.
 
 ## Eigenständig bearbeitete Tickets
-* Ticket [#40] (https://github.com/SEPMFWS422A/time2meet/issues/40): Wurde aufgeteilt in Untertickets:
-**  Ticket [#144] (https://github.com/SEPMFWS422A/time2meet/issues/144):
+* Ticket [#40](https://github.com/SEPMFWS422A/time2meet/issues/40): Wurde aufgeteilt in Untertickets:
+* * Ticket [#144](https://github.com/SEPMFWS422A/time2meet/issues/144):
 
 * Kalender (FullCalendar library) hinzugefügt (33,3% mit Chris & Mo) #6 Commits: [6adc183]
 * Gruppenliste, Modal zum Hinzufügen von Gruppen & Favoriten-Funktion implementiert  #29 Commits: [5c29974] [7b52d8b]
