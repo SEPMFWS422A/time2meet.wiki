@@ -1,4 +1,4 @@
-\documentclass[a4paper, numbers=withenddot, 10pt]{scrartcl}
+\documentclass[a4paper, numbers=withenddot, 11pt]{scrartcl}
 
 % Vorlage fuer Ausarbeitungen
 % Getestet mit pdfTeX; Kodierung: UTF8
@@ -21,6 +21,8 @@
 \usepackage{booktabs}
 \usepackage{microtype}
 \usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{array}
 \usepackage{scrhack}
 \usepackage{setspace}\setstretch{1.1}
 \parindent0pt\parskip6pt
@@ -55,7 +57,9 @@
 \begin{document}
 \maketitle
 %\tableofcontents
+\pagenumbering{gobble}
 \newpage
+\pagenumbering{arabic}
 \markdownInput{SEP_Ausarbeitung_Mohamed.md}
 %\printbibliography
 \include{erklaerung}
