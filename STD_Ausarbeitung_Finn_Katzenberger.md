@@ -16,8 +16,9 @@ Für die Qualitätssicherung wurden im Projekt regelmäßige Code-Reviews durchg
 1. Testcase: Ein Nutzer loggt sich in die App ein, navigiert zur Startseite und möchte eine neue Gruppe erstellen. Dazu klickt er auf den Button „Neue Gruppe erstellen“, woraufhin sich ein Modal öffnet, in dem er den Gruppennamen und die Beschreibung eingeben kann. Da er den Gruppennamen vergisst, aber eine Beschreibung eingibt, versucht er die Gruppe zu erstellen. Eine Fehlermeldung weist ihn darauf hin, dass der Gruppenname erforderlich ist. Nachdem er den Namen ergänzt hat, erstellt er die Gruppe erfolgreich, überprüft, ob sie in der Liste erscheint, und markiert sie anschließend als Favorit.
 2. Testcase: Wenn keine Gruppen vorhanden sind, soll die Fehlermeldung "Du bist noch in keiner Gruppe angezeigt werden."
 
-* E2E Test für die Surveyliste: Ticket [#186](https://github.com/SEPMFWS422A/time2meet/issues/186) Commit: [d960657](https://github.com/SEPMFWS422A/time2meet/commit/d960657e2e02cd5deb3024c1d0b306a79d60d9fe#diff-412995ec8082aec11493015d1ddd575287c932864e9b271158d0acfee2bd48b2)
+* E2E Test für die Surveyliste: Ticket [#186](https://github.com/SEPMFWS422A/time2meet/issues/186)
 1. Testcase: Ein Nutzer loggt sich in die App ein, navigiert zur Startseite und möchte eine neue Umfrage erstellen. Dazu klickt er auf den Button „Umfrage erstellen“, woraufhin sich ein Modal öffnet, in dem er den Titel, Beschreibung, Ort, mehrere Aktivitäts-Optionen, Tage aus dem Kalender und Uhrzeiten eingeben kann. Dann erstellt er die Umfrage erfolgreich.
+2. Testcase: Wenn ein User noch keine Umfragen vorhanden hat soll eine entsprechende Fehlermeldung angegeben werden.
 
 # Integration Tests:
 * Delete API Survey Integration Test: Ticket [#182](https://github.com/SEPMFWS422A/time2meet/issues/182)
@@ -25,7 +26,7 @@ Für die Qualitätssicherung wurden im Projekt regelmäßige Code-Reviews durchg
 
 # Unit Tests:
 * Unit Test zur ausgelagerten fetchSurveys Methode: Ticket [#183](https://github.com/SEPMFWS422A/time2meet/issues/183)
-* Unit Test zur Grouplist Komponente: Ticket [#187](https://github.com/SEPMFWS422A/time2meet/issues/187)
+* Unit Test zur Grouplist Komponente: Ticket [#187](https://github.com/SEPMFWS422A/time2meet/issues/187) --> **Im Branch componentstest**
 * Unit Test zur Survey DELETE API: Ticket [#152](https://github.com/SEPMFWS422A/time2meet/issues/152)
 
 
