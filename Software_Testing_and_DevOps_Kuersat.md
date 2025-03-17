@@ -8,13 +8,13 @@
 
 **Commits**
 
-`[f78b35c](https://github.com/SEPMFWS422A/time2meet/commit/f78b35cbd4e527750d3a329100bd37bee18444ef)`: <br/>
+[f78b35c](https://github.com/SEPMFWS422A/time2meet/commit/f78b35cbd4e527750d3a329100bd37bee18444ef): <br/>
   - Initiale Erstellung der End to End Test für Profilsettings
 
-`[c6dd20d](https://github.com/SEPMFWS422A/time2meet/commit/c6dd20dd4e21f70da0ac2ed14796e91a08322a95)`: <br/>
+[c6dd20d](https://github.com/SEPMFWS422A/time2meet/commit/c6dd20dd4e21f70da0ac2ed14796e91a08322a95): <br/>
   - Anpassung und Erweiterung der End to End Test für Profilsettings
   
-`[cd19dd1](https://github.com/SEPMFWS422A/time2meet/commit/cd19dd1343b5706c708274803a74c2e33a2a4783)`: <br/>
+[cd19dd1](https://github.com/SEPMFWS422A/time2meet/commit/cd19dd1343b5706c708274803a74c2e33a2a4783): <br/>
   - Anpassung des End to End Test für Profilsettings (Login wurde hinzugefügt)
 ### Ticket [#139](https://github.com/SEPMFWS422A/time2meet/issues/139)
 **Ziel:** 
@@ -23,7 +23,7 @@
 
 **Commits**
 
-`[88c39c6](https://github.com/SEPMFWS422A/time2meet/commit/88c39c601ee27ffd2dd5338af5fec1f140054afb)`: <br/>
+[88c39c6](https://github.com/SEPMFWS422A/time2meet/commit/88c39c601ee27ffd2dd5338af5fec1f140054afb): <br/>
   - End To End Test Friendlist hinzugefügt (Mit beachtung des modals für Freundessuche)
   - Friendlist Komponente Erweitert, um die IDs (suche für E2E vereinfacht)
   - Performenz Placeholder entfernt
@@ -35,7 +35,7 @@
 
 **Commits**
 
-`[c9ea128](https://github.com/SEPMFWS422A/time2meet/commit/c9ea128c0a69b5530e5b1922c7ce56dd82a6f86c)`: <br/>
+[c9ea128](https://github.com/SEPMFWS422A/time2meet/commit/c9ea128c0a69b5530e5b1922c7ce56dd82a6f86c): <br/>
   - Unit Test für Freunde Hinzufügen API erstellt
   - Unit Test für Freunde Entfernen API erstellt
   - Unit Test für Freundessuche API erstellt
@@ -48,19 +48,19 @@
 
 **Commits**
 
-`[3a09aa6](https://github.com/SEPMFWS422A/time2meet/commit/3a09aa6ad5c1ba8a8c5f825e5031f69b5e9d8bdb)`: <br/>
+[3a09aa6](https://github.com/SEPMFWS422A/time2meet/commit/3a09aa6ad5c1ba8a8c5f825e5031f69b5e9d8bdb): <br/>
   - Kompletter Unit Test für die komplette User API
 
-`[1995e98](https://github.com/SEPMFWS422A/time2meet/commit/1995e98d52437bc48d4e261abdab6f91762eb392)`: <br/>
+[1995e98](https://github.com/SEPMFWS422A/time2meet/commit/1995e98d52437bc48d4e261abdab6f91762eb392): <br/>
   - Anpassung des Unit Test (Lesbarkeit angepasst)
 
-`[2fc9083](https://github.com/SEPMFWS422A/time2meet/commit/2fc90838160db69ffbb0a7f3e334672b9e022b6f)`: <br/>
+[2fc9083](https://github.com/SEPMFWS422A/time2meet/commit/2fc90838160db69ffbb0a7f3e334672b9e022b6f): <br/>
   - Anpassung des Unit Test (Struktur angepasst von it auf test (wurde wieder entfernt in Commit 684ab9c, daher nicht beachten))
 
-`[046033a](https://github.com/SEPMFWS422A/time2meet/commit/046033a457d0b8cec840ad82d68c8c1d3a3e44b5)`: <br/>
+[046033a](https://github.com/SEPMFWS422A/time2meet/commit/046033a457d0b8cec840ad82d68c8c1d3a3e44b5): <br/>
   - Anpassung des Unit Test ( Status anpassung nach Feedback)
 
-`[684ab9c](https://github.com/SEPMFWS422A/time2meet/commit/684ab9cdd81f61b051fbdf32762029e44da1fd24)`: <br/>
+[684ab9c](https://github.com/SEPMFWS422A/time2meet/commit/684ab9cdd81f61b051fbdf32762029e44da1fd24): <br/>
   - Struktur  des Unit Test angepasst(von test auf it )
 
 ### Ticket [#142](https://github.com/SEPMFWS422A/time2meet/issues/142)
@@ -70,7 +70,7 @@
 
 **Commits**
 
-`[684ab9c](https://github.com/SEPMFWS422A/time2meet/commit/684ab9cdd81f61b051fbdf32762029e44da1fd24)`: <br/>
+[684ab9c](https://github.com/SEPMFWS422A/time2meet/commit/684ab9cdd81f61b051fbdf32762029e44da1fd24): <br/>
   - Unit Test für "Participatinglist" hinzugefügt
 
 
@@ -81,7 +81,7 @@
 
 **Commits**
 
-`[7eaa54a](https://github.com/SEPMFWS422A/time2meet/commit/7eaa54a733bff7a612501b6dc025e2616284c39b)`: <br/>
+[7eaa54a](https://github.com/SEPMFWS422A/time2meet/commit/7eaa54a733bff7a612501b6dc025e2616284c39b): <br/>
   - Integration Test mit jest für Friendlist erstellt
 
 ### Ticket [#177](https://github.com/SEPMFWS422A/time2meet/issues/177)
@@ -91,7 +91,7 @@
 
 **Commits**
 
-`782167f](https://github.com/SEPMFWS422A/time2meet/commit/782167f14668012d57403058a55379f891b945b4)`: <br/>
+[782167f](https://github.com/SEPMFWS422A/time2meet/commit/782167f14668012d57403058a55379f891b945b4): <br/>
   - Integration Test mit jest für Profilsettings erstellt
 
 ## **Kollaborative Tickets**
@@ -104,10 +104,10 @@
 
 **Commits**
 
-`[1e5371b](https://github.com/SEPMFWS422A/time2meet/commit/1e5371b5d3552a5f3181461e407d2b6f0993f998)`: <br/>
+[1e5371b](https://github.com/SEPMFWS422A/time2meet/commit/1e5371b5d3552a5f3181461e407d2b6f0993f998): <br/>
   - Integration Test mit Cypress für das generierte ICS Datei erstellt in dem geprüft wird ob der Inhalt mit dem Kalendar Inhalt übereinstimmt
 
-`[9b844c4](https://github.com/SEPMFWS422A/time2meet/commit/9b844c4bee6cf7061eaa74266988727df781e3ed)`: <br/>
+[9b844c4](https://github.com/SEPMFWS422A/time2meet/commit/9b844c4bee6cf7061eaa74266988727df781e3ed): <br/>
   - Anpassung vorgenommen, das die werte nicht Statisch sondern Dynamisch getestet werden, wenn mehr Events hinzugefügt wird
 
 ### Ticket [#106](https://github.com/SEPMFWS422A/time2meet/issues/106)
@@ -118,5 +118,5 @@
 
 **Commits**
 
-`[a3d0a54](https://github.com/SEPMFWS422A/time2meet/commit/a3d0a54aa151978879f054d8a7e30f59ab3d61ea)`: <br/>
+[a3d0a54](https://github.com/SEPMFWS422A/time2meet/commit/a3d0a54aa151978879f054d8a7e30f59ab3d61ea): <br/>
   - Integration Konfiguration von Jest
