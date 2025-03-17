@@ -2,9 +2,13 @@
 ## Software Engineering
 * Ticketverwaltung
   --> ich habe (wie auch durch einigen Tickets zu erkennen ist (Siehe Tickets in Review)) Aufgaben bzw. Reviews verteilt 
-* Retroperspektiv teilgenommen von Finn Leo Katzenberger
+* Retroperspektiv als Teilnehmer teilgenommen
+  - Kritische Reflektion über das Projekt
+  - Aspekte der Reflektion wurde in Gruppe besprochen
 * Kundenreview teilgenommen / vorgestellt
 * Teilnahme am Weekly
+  - Ticketverteilung
+  - Besprechung des Fortschritts
 ### **Selbstbearbeitete Tickets**
 
 ### Ticket [#2](https://github.com/SEPMFWS422A/time2meet/issues/2)

@@ -1,4 +1,18 @@
 # DevOps & Testing
+
+## Review
+
+### Ticket [#104](https://github.com/SEPMFWS422A/time2meet/issues/104)
+
+**Ziel:** <br/> 
+- Es sollten nach Fehlern / Unnötigen Code geschaut werden die dann als Review festgehalten werden sollte
+
+
+**Commits**
+[ba6101b](https://github.com/SEPMFWS422A/time2meet/commit/ba6101bd0c5dd77201bd689bde14fdacaec5d924#r153420085): <br/>
+  - Im Code als Kommentar verfasst was entfernt werden soll
+
+
 ## Selbstbearbeitete Tickets
 
 ### Ticket [#59](https://github.com/SEPMFWS422A/time2meet/issues/59)
