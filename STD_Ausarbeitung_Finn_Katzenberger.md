@@ -9,8 +9,6 @@ Für die Qualitätssicherung wurden im Projekt regelmäßige Code-Reviews durchg
 * Erstellen einer Datenbank [#21](https://github.com/SEPMFWS422A/time2meet/issues/21)
   Review abgeschlossen
 
-
-
 # E2E Tests:
 * Statischen Kalender Testen e2e [#20](https://github.com/SEPMFWS422A/time2meet/issues/20) (Zusammen erstellt mit: Mohamed, Ileana und Chris)  
   - Commit: [f22e18c](https://github.com/SEPMFWS422A/time2meet/commit/f22e18c9e77c462b940ccf5f776ec5d1ef77bdc2), Anteil am Commit: 25% | Wechseln der Ansichten
@@ -23,7 +21,6 @@ Für die Qualitätssicherung wurden im Projekt regelmäßige Code-Reviews durchg
 # Integration Tests:
 * Delete Survey Integration Test: Ticket [#182](https://github.com/SEPMFWS422A/time2meet/issues/182)
   - Hier habe ich darauf geachtet, dass jeder Case von dem API Endpunkt abgedeckt wird.
-* 
 
 # Unit Tests:
 * Unit Test zur ausgelagerte fetchSurveys Methode: Ticket [#183](https://github.com/SEPMFWS422A/time2meet/issues/183)
