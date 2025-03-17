@@ -33,25 +33,25 @@
 
 **Commits:**
 
-6846749:  <br/>
+[6846749](https://github.com/SEPMFWS422A/time2meet/commit/6846749565f80d9859540134e062e5edecd4e5a9):  <br/>
   - Initiale Erstellung der Profilsettings-Komponente  
   - Hinzufügen der Route  
   - Einpflegung der Route in die Navbar
 
-a96e603: <br/> 
+[a96e603](https://github.com/SEPMFWS422A/time2meet/commit/a96e60390ba904c2aae3cb3063cee0287a0738e6): <br/> 
   - Anpassung des Paddings von globaler Ebene auf Seitenebene  
 
-eb5356f:  <br/>
+[eb5356f](https://github.com/SEPMFWS422A/time2meet/commit/eb5356f8146c585dff6960b1b3d4999eff1c5160):  <br/>
   - Unnötige Kommentare entfernt  
   - Einzelne HTML-Komponenten mit IDs versehen (für Tests)  
 
-f49a029:  <br/>
+[f49a029](https://github.com/SEPMFWS422A/time2meet/commit/f49a029b0264e5043eceaa30249097fb25f13c6d):  <br/>
   - Einbindung der Navbar in die Profilsettings-Komponente  
 
-83df405:  <br/>
+[83df405](https://github.com/SEPMFWS422A/time2meet/commit/83df405b9864fc240ba13f86fddff98edb5b0c57):  <br/>
   - Validierungen für Profilsettings eingebaut (Profilbild, Geburtsjahr)  
 
-10689fb: <br/> 
+[10689fb](https://github.com/SEPMFWS422A/time2meet/commit/10689fb712d20a79fe2f8743cb82ff651665d47b): <br/> 
   - Anpassung der E-Mail-Anzeige  
 
 
@@ -68,22 +68,21 @@ _Ticket #58 wurde im Ticket #98 mitbearbeitet_
 
 **Commits:**
 
-faa5c59:<br/>
+[faa5c59](https://github.com/SEPMFWS422A/time2meet/commit/faa5c596f58fd4f1ba3f31b955aeb439ee714512):<br/>
   - Installation von axios
   - Initiale Erstellung der APIs für User
   - Anbindung der User APIs in Profilsetting
 
-e1cb7bb:<br/>
+[e1cb7bb](https://github.com/SEPMFWS422A/time2meet/commit/e1cb7bb73237cc5ddd20f812406e2f34f64b3195):<br/>
   - Das hinzufügen des Decode fürs entschlüssen des Tokens
   - Anpassung des API Strukturs
 
-e9c68b6:<br/>
+[e9c68b6](https://github.com/SEPMFWS422A/time2meet/commit/e9c68b68eec2bff8db24fb317ea255e416339cf4):<br/>
   - Anpassung am API und der Struktur
 
-9e5fe56:<br/>
+[9e5fe56](https://github.com/SEPMFWS422A/time2meet/commit/9e5fe56be508fa6551b93347830b4941484c0dae):<br/>
   - Verbesserungsvorschlag vom Review übernommen
-2565c55:<br/>
-  - Entfernen von Warnings
+
 
 ### Ticket [#108](https://github.com/SEPMFWS422A/time2meet/issues/108) & Ticket [#126](https://github.com/SEPMFWS422A/time2meet/issues/126)
 _Ticket #126 wurde im Ticket #108 mitbearbeitet, Commit mit Verbesserung wurde in Ticket #126 committet_
@@ -98,20 +97,21 @@ _Ticket #126 wurde im Ticket #108 mitbearbeitet, Commit mit Verbesserung wurde i
 
 **Commits:**
 
-d31e4e9:<br/>
+[d31e4e9](https://github.com/SEPMFWS422A/time2meet/commit/d31e4e9bbe5b22706c6b1c067cacff81b1b5bae9):<br/>
   - Initiale hinzufügen vom Freundes API (get anfrage)
   - Initiale Anbindung ans Friendlist
 
-ec879ca:<br/>
+[ec879ca](https://github.com/SEPMFWS422A/time2meet/commit/ec879cacb8bf27094d867a2c99543a7ea49d147f):<br/>
   - weitere API anbindungen search => user; remove => Remove Friend; add => Add Friend
   - API Struktur angepasst
   - Weitere Komponente erstellt für die suche von Benutzer (direkte anbindung an search api)
   - Friendlist angepasst, das diese sich dynamisch anpasst
 
-e69fd7f & 2565c55:<br/>
+[e69fd7f](https://github.com/SEPMFWS422A/time2meet/commit/e69fd7f6b77ac339861287efc557f49f7b19b0df) & [2565c55](https://github.com/SEPMFWS422A/time2meet/commit/2565c55f415fa131c2388f386c079797d33e5ffd):<br/>
   - Kleine Anpassungen am Code vorgenommen (Performenz & Warning entfernt)
 
----
+[2565c55](https://github.com/SEPMFWS422A/time2meet/commit/2565c55f415fa131c2388f386c079797d33e5ffd):<br/>
+  - Entfernen von Warnings
 
 ### Ticket [#118](https://github.com/SEPMFWS422A/time2meet/issues/118)
 **Ziel:**  
@@ -120,7 +120,7 @@ e69fd7f & 2565c55:<br/>
 - Commit in der Tabelle bildet das Ziel ab
 
 **Commits:** <br/>
-f1558b4:
+[f1558b4](https://github.com/SEPMFWS422A/time2meet/commit/f1558b46d84ee81adeb9b56a119c36e6c59880c2): <br/>
   - Sign Up Button entfernt
 
 
@@ -132,18 +132,18 @@ f1558b4:
 
 **Commits:**
 
-0c14c0d: <br/> 
+[0c14c0d](https://github.com/SEPMFWS422A/time2meet/commit/0c14c0d016ee0a4fd544e1ca8e49384255c15e41): <br/> 
   - Zwei APIs erstellt  
   - API 1: Gibt Umfragen zurück, bei denen der aktuelle Benutzer Creator ist  
   - API 2: Gibt Umfragen zurück, bei denen der aktuelle Benutzer Teilnehmer ist  
 
-0d96967:  <br/>
+[0d96967](https://github.com/SEPMFWS422A/time2meet/commit/0d96967634c9ae03f78b74f8f58e9f55d2c77bff):  <br/>
   - Nach Rücksprache mit Finn Leo Katzenberger:  
     - Nur eine API bleibt erhalten  
     - Diese filtert nach Teilnehmern  
     - Frontend filtert dann selbst nach dem Creator, bei dem der aktuelle User eingetragen ist  
 
-14c872b:  <br/>
+[14c872b](https://github.com/SEPMFWS422A/time2meet/commit/14c872b25809254b388bad46e4ef79260035ce60):  <br/>
   - Problem: API konnte Umfragen nicht finden, da keine ObjectID gelesen werden konnte  
   - Finn Leo Katzenberger hat bei der Recherche geholfen
 
