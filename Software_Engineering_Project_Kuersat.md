@@ -1,5 +1,4 @@
-# Ausarbeitung des Projekts
-## Software Engineering
+# Software Engineering Project
 * Ticketverwaltung
   --> ich habe (wie auch durch einigen Tickets zu erkennen ist (Siehe Tickets in Review)) Aufgaben bzw. Reviews verteilt 
 * Retroperspektiv als Teilnehmer teilgenommen
@@ -9,14 +8,13 @@
 * Teilnahme am Weekly
   - Ticketverteilung
   - Besprechung des Fortschritts
-### **Selbstbearbeitete Tickets**
+## Selbstbearbeitete Tickets
 
 ### Ticket [#2](https://github.com/SEPMFWS422A/time2meet/issues/2)
 **Ziel:**  
 - Kanbanboard für Ticket-Übersicht erstellt  
 - Siehe [Link](https://github.com/orgs/SEPMFWS422A/projects/1)
 
----
 
 ### Ticket [#57](https://github.com/SEPMFWS422A/time2meet/issues/57)
 **Ziel:**  
@@ -151,7 +149,7 @@ _Ticket #126 wurde im Ticket #108 mitbearbeitet, Commit mit Verbesserung wurde i
   - Problem: API konnte Umfragen nicht finden, da keine ObjectID gelesen werden konnte  
   - Finn Leo Katzenberger hat bei der Recherche geholfen
 
-### **Kollaborative Tickets**
+## Kollaborative Tickets
 
 ### Ticket [#06](https://github.com/SEPMFWS422A/time2meet/issues/6)
 **Ziel:**  
