@@ -44,6 +44,10 @@
 
 
    - **[77bfb30](https://github.com/SEPMFWS422A/time2meet/commit/77bfb3050b94d36aeb303ffe757b999fd010a7a0)**
+6. **Ticket [#137](https://github.com/SEPMFWS422A/time2meet/issues/137):** Implementierung der Umfrage-Put-Api, zum ändern von eigen erstellten Umfragen.
+
+
+   - **[261c471](https://github.com/SEPMFWS422A/time2meet/commit/261c471d4952cb2fd955b21480bb3c2f7c08db02)**
 ## Kollaborative Tickets
 
 1. **Ticket [#6](https://github.com/SEPMFWS422A/time2meet/issues/6):** Erstellen eines statischen Kalendars.
@@ -82,12 +86,12 @@
    - **[af0367e](https://github.com/SEPMFWS422A/time2meet/commit/af0367e3328deb7a150d73014db881de21615f8b)**
    - **Beteiligung: 33,33%**
 
-4. **Ticket [#101](https://github.com/SEPMFWS422A/time2meet/issues/101):** Erstellung eines Schemas für Events
+4. **Ticket [#99](https://github.com/SEPMFWS422A/time2meet/issues/99):** Erstellung eines Schemas für Events
 
    - **[7f58152](https://github.com/SEPMFWS422A/time2meet/commit/7f581520ac8531e454fba992a0b7e5c50f6396b1)**
    - **Beteiligung: 33,33%**
 
-4. **Ticket [#101](https://github.com/SEPMFWS422A/time2meet/issues/101):** Jest-Konfiguration um testen zu können
+4. **Ticket [#106](https://github.com/SEPMFWS422A/time2meet/issues/106):** Jest-Konfiguration um testen zu können
 
    - **[a3d0a54](https://github.com/SEPMFWS422A/time2meet/commit/a3d0a54aa151978879f054d8a7e30f59ab3d61ea)**
    - **Beteiligung: 33,33%**
