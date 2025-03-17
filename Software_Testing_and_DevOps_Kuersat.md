@@ -110,7 +110,7 @@
   - Integration Test mit jest für Profilsettings erstellt
 
 ---
-### Tickets mit Punkteverteilung
+### **Kollaborative Tickets**
 | Tickets  | Commits | Anteil |
 | ------------- | ------------- | ------------- | 
 | Ticket [#13](https://github.com/SEPMFWS422A/time2meet/issues/13)  | [1e5371b](https://github.com/SEPMFWS422A/time2meet/commit/1e5371b5d3552a5f3181461e407d2b6f0993f998#diff-4bf4596fa480c7d7d1fd4610517b5dbdda5315e292c9e0f9bf86e688b6cad4f2) <br/> [9b844c4](https://github.com/SEPMFWS422A/time2meet/commit/9b844c4bee6cf7061eaa74266988727df781e3ed)  | Alle Commits 50% aufgeteilt mit Kürsat Darcan; Timo Neuhaus |

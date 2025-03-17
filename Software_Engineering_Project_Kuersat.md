@@ -163,7 +163,7 @@ _Ticket #126 wurde im Ticket #108 mitbearbeitet, Commit mit Verbesserung wurde i
   - Finn Leo Katzenberger hat bei der Recherche geholfen
 
 ---
-### **Tickets mit Punkteverteilung**
+### **Kollaborative Tickets**
 | Tickets  | Commits | Anteil |
 | ------------- | ------------- | ------------- |
 | Ticket [#6](https://github.com/SEPMFWS422A/time2meet/issues/6)  | [2fa0c75](https://github.com/SEPMFWS422A/time2meet/commit/2fa0c7564e3f66fcbf1c87983a33a66bc3bda256) | Mob Programming mit allen Studenten die Vorort waren (16.67% Kürsat Darcan; Finn Leo Katzenberger; Ileana Stainmann; Christian Huwendiek; Timo Neuhaus; Mohamd El Marraki) |
