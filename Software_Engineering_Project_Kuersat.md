@@ -31,7 +31,7 @@ Ticket [#57](https://github.com/SEPMFWS422A/time2meet/issues/57)
   - Kalender-Sichtbarkeit  
   - Theme  
   - Möglichkeit, Passwort zu ändern  
-- Alle Commits in der Tabelle bilden das Ziel ab  
+- Alle Commits unten bilden das Ziel ab  
 
 **Commits:**
 
@@ -66,7 +66,7 @@ _Ticket #58 wurde im Ticket #98 mitbearbeitet_
   - User bearbeiten  
   - User löschen  
 - Anbindung ans Profilsetting (Ticket #58)  
-- Alle Commits in der Tabelle bilden das Ziel ab
+- Alle Commits unten bilden das Ziel ab
 
 **Commits:**
 
@@ -95,7 +95,7 @@ _Ticket #126 wurde im Ticket #108 mitbearbeitet, Commit mit Verbesserung wurde i
   - Freunde entfernen  
   - Freunde favorisieren  
 - Anbindung an Friendlist (Ticket #126)  
-- Alle Commits in der Tabelle bilden das Ziel ab
+- Alle Commits unten bilden das Ziel ab
 
 **Commits:**
 
@@ -148,6 +148,7 @@ Ticket [#129](https://github.com/SEPMFWS422A/time2meet/issues/129)
 [14c872b](https://github.com/SEPMFWS422A/time2meet/commit/14c872b25809254b388bad46e4ef79260035ce60):  <br/>
   - Problem: API konnte Umfragen nicht finden, da keine ObjectID gelesen werden konnte  
   - Finn Leo Katzenberger hat bei der Recherche geholfen
+  - Für den Commit 50 / 50 Kürsat Darcan & Finn Leo Katzenberger
 
 ## Kollaborative Tickets
 
@@ -157,14 +158,14 @@ Ticket [#06](https://github.com/SEPMFWS422A/time2meet/issues/6)
 - Vorgehen:  
   - Commit: [2fa0c75](https://github.com/SEPMFWS422A/time2meet/commit/2fa0c7564e3f66fcbf1c87983a33a66bc3bda256) 
   - Nur bei diesem Commit beteiligt  
-  - Mob Programming vor Ort betrieben  
+  - Mob Programming vor Ort betrieben  (Alle 16.67 %)
   - Besprochen, welche Tools und Komponenten (z. B. Kalender) verwendet werden sollen  
 
 
 Ticket [#07](https://github.com/SEPMFWS422A/time2meet/issues/7)
 **Ziel:**  
 - Events aus dem Kalender als .ics-Datei exportieren können  
-- Beteiligte: Kürsat Darcan, Timo Neuhaus (beide gleich beteiligt, siehe Tabelle)  
+- Beteiligte: Kürsat Darcan, Timo Neuhaus (beide gleich beteiligt je 50%)  
 - Vorgehen:  
   - Zum Zeitpunkt stand nur der MVP  
   - Ziel: Statische Events exportieren als .ics-Datei
@@ -181,7 +182,7 @@ Ticket [#07](https://github.com/SEPMFWS422A/time2meet/issues/7)
 Ticket [#21](https://github.com/SEPMFWS422A/time2meet/issues/21)
 **Ziel:**  
 - Die Datenbank soll mit der Anwendung verbunden werden  
-- Beteiligte: Kürsat Darcan, Mohamed El Marraki, Timo Neuhaus (alle gleich beteiligt, siehe Tabelle)  
+- Beteiligte: Kürsat Darcan, Mohamed El Marraki, Timo Neuhaus (alle gleich beteiligt 33.3%)  
 - Vorgehen:  
   - Recherche wurde von allen betrieben  
   - Pair Programming wurde verwendet, um die Datenbanken hinzuzufügen  
@@ -197,7 +198,7 @@ Ticket [#21](https://github.com/SEPMFWS422A/time2meet/issues/21)
 Ticket [#97](https://github.com/SEPMFWS422A/time2meet/issues/97)
 **Ziel:**  
 - Schema für User erstellen, das vorgibt, wie ein User aufgebaut ist  
-- Beteiligte: Kürsat Darcan, Mohamed El Marraki, Timo Neuhaus (alle gleich beteiligt, siehe Tabelle)  
+- Beteiligte: Kürsat Darcan, Mohamed El Marraki, Timo Neuhaus (alle gleich beteiligt 33.3%)  
 - Vorgehen:  
   - Im Team besprochen, welche Variablen/Parameter notwendig sind  
   - Schema entsprechend hinzugefügt  
@@ -213,7 +214,7 @@ Ticket [#97](https://github.com/SEPMFWS422A/time2meet/issues/97)
 Ticket [#99](https://github.com/SEPMFWS422A/time2meet/issues/99)
 **Ziel:**  
 - Schema für Events erstellen, das vorgibt, wie ein Event aufgebaut ist  
-- Beteiligte: Kürsat Darcan, Mohamed El Marraki, Timo Neuhaus (alle gleich beteiligt, siehe Tabelle)  
+- Beteiligte: Kürsat Darcan, Mohamed El Marraki, Timo Neuhaus (alle gleich beteiligt 33.3%)  
 - Vorgehen:  
   - In der Gruppe besprochen, welche Variablen/Parameter notwendig sind  
   - Schema entsprechend hinzugefügt  
@@ -224,9 +225,10 @@ Ticket [#99](https://github.com/SEPMFWS422A/time2meet/issues/99)
 
 
 Ticket [#101](https://github.com/SEPMFWS422A/time2meet/issues/101)
+
 **Ziel:**  
 - Schema für Umfragen erstellen, das vorgibt, wie eine Umfrage aufgebaut ist  
-- Beteiligte: Kürsat Darcan, Mohamed El Marraki, Timo Neuhaus (alle gleich beteiligt, siehe Tabelle)  
+- Beteiligte: Kürsat Darcan, Mohamed El Marraki, Timo Neuhaus (alle gleich beteiligt 33.3%)  
 - Vorgehen:  
   - In der Gruppe besprochen, welche Variablen/Parameter notwendig sind  
   - Schema entsprechend hinzugefügt  
@@ -240,9 +242,10 @@ Ticket [#101](https://github.com/SEPMFWS422A/time2meet/issues/101)
   - Kleine Anpassung des Umfrage Schemas
 
 Ticket [#103](https://github.com/SEPMFWS422A/time2meet/issues/103)
+
 **Ziel:**  
 - Schema für Gruppen erstellen, das vorgibt, wie eine Gruppe aufgebaut ist  
-- Beteiligte: Kürsat Darcan, Mohamed El Marraki, Timo Neuhaus (alle gleich beteiligt, siehe Tabelle)  
+- Beteiligte: Kürsat Darcan, Mohamed El Marraki, Timo Neuhaus (alle gleich beteiligt 33.3%)  
 - Vorgehen:  
   - In der Gruppe besprochen, welche Variablen/Parameter notwendig sind  
   - Umsetzung durch Pair Programming  
@@ -253,9 +256,10 @@ Ticket [#103](https://github.com/SEPMFWS422A/time2meet/issues/103)
   - Initiale Erstellung der Gruppen Schema
 
 Ticket [#124](https://github.com/SEPMFWS422A/time2meet/issues/124)
+
 **Ziel:**  
 - Bugfix: Nach Logout konnte man mit dem Zurück-Button wieder auf die Seiten zugreifen, ohne sich anzumelden  
-- Beteiligte: Kürsat Darcan, Mohamed El Marraki (beide gleich beteiligt, siehe Tabelle)  
+- Beteiligte: Kürsat Darcan, Mohamed El Marraki (beide gleich beteiligt 50%)  
 - Vorgehen:  
   - Recherche, wie man das Problem am besten löst  
   - Umsetzung durch gemeinsames Wissen
