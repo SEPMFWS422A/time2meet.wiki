@@ -1,5 +1,15 @@
 # Reviews / Qualitätssicherung
 Für die Qualitätssicherung wurden im Projekt regelmäßige Code-Reviews durchgeführt, um die Code-Qualität zu gewährleisten und Best Practices einzuhalten. Im Folgenden werden die Tickets aufgelistet, zu denen ich ein Code-Review durchgeführt habe:
+* Handy Ansicht für die Modals [#79](https://github.com/SEPMFWS422A/time2meet/issues/79)
+  Review abgeschlossen: Ich konnte keine Fehler mehr feststellen, und alles funktionierte wie erwartet.
+* Handy Ansicht für Profile verwalten [#79](https://github.com/SEPMFWS422A/time2meet/issues/79)
+  Review abgeschlossen: Ich hatte noch eine Empfehlung im Code angesprochen und das wurde umgesetzt.
+* Handyansicht zur Umfragenerstellung [#123](https://github.com/SEPMFWS422A/time2meet/issues/123)
+  Review abgeschlossen: Ich konnte keine Fehler mehr feststellen, und alles funktionierte wie erwartet.
+* Erstellen einer Datenbank [#21](https://github.com/SEPMFWS422A/time2meet/issues/21)
+  Review abgeschlossen
+
+
 
 # E2E Tests:
 * Statischen Kalender Testen e2e [#20](https://github.com/SEPMFWS422A/time2meet/issues/20) (Zusammen erstellt mit: Mohamed, Ileana und Chris)  
