@@ -2,7 +2,7 @@
 
 ## Review
 
-### Ticket [#104](https://github.com/SEPMFWS422A/time2meet/issues/104)
+Ticket [#104](https://github.com/SEPMFWS422A/time2meet/issues/104)
 
 **Ziel:** <br/> 
 - Es sollten nach Fehlern / Unnötigen Code geschaut werden die dann als Review festgehalten werden sollte
@@ -15,7 +15,7 @@
 
 ## Selbstbearbeitete Tickets
 
-### Ticket [#59](https://github.com/SEPMFWS422A/time2meet/issues/59)
+Ticket [#59](https://github.com/SEPMFWS422A/time2meet/issues/59)
 **Ziel:** 
 - Es sollte für die Komponente Profilsetting eine Umfassende End To End Test mit Cypress geschrieben werden
 - Alle Commits in der Tabelle bilden das Ziel ab  
@@ -30,7 +30,8 @@
   
 [cd19dd1](https://github.com/SEPMFWS422A/time2meet/commit/cd19dd1343b5706c708274803a74c2e33a2a4783): <br/>
   - Anpassung des End to End Test für Profilsettings (Login wurde hinzugefügt)
-### Ticket [#139](https://github.com/SEPMFWS422A/time2meet/issues/139)
+
+Ticket [#139](https://github.com/SEPMFWS422A/time2meet/issues/139)
 **Ziel:** 
 - Es sollte für die Komponente Friendlist eine Umfassende End To End Test mit Cypress geschrieben werden
 - Alle Commits in der Tabelle bilden das Ziel ab  
@@ -42,7 +43,7 @@
   - Friendlist Komponente Erweitert, um die IDs (suche für E2E vereinfacht)
   - Performenz Placeholder entfernt
 
-### Ticket [#140](https://github.com/SEPMFWS422A/time2meet/issues/140)
+Ticket [#140](https://github.com/SEPMFWS422A/time2meet/issues/140)
 **Ziel:** 
 - Es sollte für die gesamtes Freundes API eine Umfassende Unit mit Jest geschrieben werden
 - Alle Commits in der Tabelle bilden das Ziel ab  
@@ -55,7 +56,7 @@
   - Unit Test für Freundessuche API erstellt
   - Unit Test für die Freundesanzeige erstellt
 
-### Ticket [#141](https://github.com/SEPMFWS422A/time2meet/issues/141)
+Ticket [#141](https://github.com/SEPMFWS422A/time2meet/issues/141)
 **Ziel:** 
 - Es sollte für die gesamtes User API eine Umfassende Unit mit Jest geschrieben werden
 - Alle Commits in der Tabelle bilden das Ziel ab  
@@ -77,7 +78,7 @@
 [684ab9c](https://github.com/SEPMFWS422A/time2meet/commit/684ab9cdd81f61b051fbdf32762029e44da1fd24): <br/>
   - Struktur  des Unit Test angepasst(von test auf it )
 
-### Ticket [#142](https://github.com/SEPMFWS422A/time2meet/issues/142)
+Ticket [#142](https://github.com/SEPMFWS422A/time2meet/issues/142)
 **Ziel:** 
 - Hier sollte nur die Get Anfrage der Umfrageliste geprüft werden mit jest
 - Alle Commits in der Tabelle bilden das Ziel ab  
@@ -88,7 +89,7 @@
   - Unit Test für "Participatinglist" hinzugefügt
 
 
-### Ticket [#176](https://github.com/SEPMFWS422A/time2meet/issues/176)
+Ticket [#176](https://github.com/SEPMFWS422A/time2meet/issues/176)
 **Ziel:** 
 -  Hier sollte die Integrationstest für Freundliste erstellt werden
 - Alle Commits in der Tabelle bilden das Ziel ab
@@ -98,7 +99,7 @@
 [7eaa54a](https://github.com/SEPMFWS422A/time2meet/commit/7eaa54a733bff7a612501b6dc025e2616284c39b): <br/>
   - Integration Test mit jest für Friendlist erstellt
 
-### Ticket [#177](https://github.com/SEPMFWS422A/time2meet/issues/177)
+Ticket [#177](https://github.com/SEPMFWS422A/time2meet/issues/177)
 **Ziel:** 
 -  Hier sollte die Integrationstest für Profilsettings erstellt werden
 - Alle Commits in der Tabelle bilden das Ziel ab 
@@ -110,7 +111,7 @@
 
 ## **Kollaborative Tickets**
 
-### Ticket [#13](https://github.com/SEPMFWS422A/time2meet/issues/13)
+Ticket [#13](https://github.com/SEPMFWS422A/time2meet/issues/13)
 **Ziel:**
 - Es sollte für die Generierung des .ics Dateis die Integrations Test erstellt werden.
 - Zum damaligen Zeitpunkt wurde der Test mit Cypress geschrieben
@@ -124,7 +125,7 @@
 [9b844c4](https://github.com/SEPMFWS422A/time2meet/commit/9b844c4bee6cf7061eaa74266988727df781e3ed): <br/>
   - Anpassung vorgenommen, das die werte nicht Statisch sondern Dynamisch getestet werden, wenn mehr Events hinzugefügt wird
 
-### Ticket [#106](https://github.com/SEPMFWS422A/time2meet/issues/106)
+Ticket [#106](https://github.com/SEPMFWS422A/time2meet/issues/106)
 **Ziel:** 
 - Ziel war es das Framework Jest ins Anwendung aufzunehmen.
 - Per Pair Programming wurde das auf einem Rechner gemacht und hinzugefügt

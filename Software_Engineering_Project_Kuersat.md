@@ -10,13 +10,13 @@
   - Besprechung des Fortschritts
 ## Selbstbearbeitete Tickets
 
-### Ticket [#2](https://github.com/SEPMFWS422A/time2meet/issues/2)
+Ticket [#2](https://github.com/SEPMFWS422A/time2meet/issues/2)
 **Ziel:**  
 - Kanbanboard für Ticket-Übersicht erstellt  
 - Siehe [Link](https://github.com/orgs/SEPMFWS422A/projects/1)
 
 
-### Ticket [#57](https://github.com/SEPMFWS422A/time2meet/issues/57)
+Ticket [#57](https://github.com/SEPMFWS422A/time2meet/issues/57)
 **Ziel:**  
 - Profilsettings-Seite fürs MVP erstellen  
 - Enthaltene Eigenschaften:  
@@ -57,7 +57,7 @@
   - Anpassung der E-Mail-Anzeige  
 
 
-### Ticket [#98](https://github.com/SEPMFWS422A/time2meet/issues/98) & Ticket [#58](https://github.com/SEPMFWS422A/time2meet/issues/58)
+Ticket [#98](https://github.com/SEPMFWS422A/time2meet/issues/98) & Ticket [#58](https://github.com/SEPMFWS422A/time2meet/issues/58)
 _Ticket #58 wurde im Ticket #98 mitbearbeitet_
 
 **Ziel:**  
@@ -86,7 +86,7 @@ _Ticket #58 wurde im Ticket #98 mitbearbeitet_
   - Verbesserungsvorschlag vom Review übernommen
 
 
-### Ticket [#108](https://github.com/SEPMFWS422A/time2meet/issues/108) & Ticket [#126](https://github.com/SEPMFWS422A/time2meet/issues/126)
+Ticket [#108](https://github.com/SEPMFWS422A/time2meet/issues/108) & Ticket [#126](https://github.com/SEPMFWS422A/time2meet/issues/126)
 _Ticket #126 wurde im Ticket #108 mitbearbeitet, Commit mit Verbesserung wurde in Ticket #126 committet_
 
 **Ziel:**  
@@ -115,7 +115,7 @@ _Ticket #126 wurde im Ticket #108 mitbearbeitet, Commit mit Verbesserung wurde i
 [2565c55](https://github.com/SEPMFWS422A/time2meet/commit/2565c55f415fa131c2388f386c079797d33e5ffd):<br/>
   - Entfernen von Warnings
 
-### Ticket [#118](https://github.com/SEPMFWS422A/time2meet/issues/118)
+Ticket [#118](https://github.com/SEPMFWS422A/time2meet/issues/118)
 **Ziel:**  
 - Nach Fertigstellung des Logins:  
   - Sign Up Button aus der Navbar entfernen  
@@ -126,7 +126,7 @@ _Ticket #126 wurde im Ticket #108 mitbearbeitet, Commit mit Verbesserung wurde i
   - Sign Up Button entfernt
 
 
-### Ticket [#129](https://github.com/SEPMFWS422A/time2meet/issues/129)
+Ticket [#129](https://github.com/SEPMFWS422A/time2meet/issues/129)
 **Ziel:**  
 - Ursprünglich war geplant, dass für die Umfrageseite zwei APIs hinzugefügt werden sollen:  
   - Eine API für alle Umfragen, bei denen man Creator ist  
@@ -151,7 +151,7 @@ _Ticket #126 wurde im Ticket #108 mitbearbeitet, Commit mit Verbesserung wurde i
 
 ## Kollaborative Tickets
 
-### Ticket [#06](https://github.com/SEPMFWS422A/time2meet/issues/6)
+Ticket [#06](https://github.com/SEPMFWS422A/time2meet/issues/6)
 **Ziel:**  
 - Erster MVP von Time2Meet erstellen  
 - Vorgehen:  
@@ -161,7 +161,7 @@ _Ticket #126 wurde im Ticket #108 mitbearbeitet, Commit mit Verbesserung wurde i
   - Besprochen, welche Tools und Komponenten (z. B. Kalender) verwendet werden sollen  
 
 
-### Ticket [#07](https://github.com/SEPMFWS422A/time2meet/issues/7)
+Ticket [#07](https://github.com/SEPMFWS422A/time2meet/issues/7)
 **Ziel:**  
 - Events aus dem Kalender als .ics-Datei exportieren können  
 - Beteiligte: Kürsat Darcan, Timo Neuhaus (beide gleich beteiligt, siehe Tabelle)  
@@ -178,7 +178,7 @@ _Ticket #126 wurde im Ticket #108 mitbearbeitet, Commit mit Verbesserung wurde i
   - Kleine Anpassung der Struktur
 
 
-### Ticket [#21](https://github.com/SEPMFWS422A/time2meet/issues/21)
+Ticket [#21](https://github.com/SEPMFWS422A/time2meet/issues/21)
 **Ziel:**  
 - Die Datenbank soll mit der Anwendung verbunden werden  
 - Beteiligte: Kürsat Darcan, Mohamed El Marraki, Timo Neuhaus (alle gleich beteiligt, siehe Tabelle)  
@@ -194,7 +194,7 @@ _Ticket #126 wurde im Ticket #108 mitbearbeitet, Commit mit Verbesserung wurde i
 [a5a44c6](https://github.com/SEPMFWS422A/time2meet/commit/a5a44c66571285d8792975fa6d080b4756a650e6): <br/>
   - Anpassung der Datenbanken verbindung
 
-### Ticket [#97](https://github.com/SEPMFWS422A/time2meet/issues/97)
+Ticket [#97](https://github.com/SEPMFWS422A/time2meet/issues/97)
 **Ziel:**  
 - Schema für User erstellen, das vorgibt, wie ein User aufgebaut ist  
 - Beteiligte: Kürsat Darcan, Mohamed El Marraki, Timo Neuhaus (alle gleich beteiligt, siehe Tabelle)  
@@ -210,7 +210,7 @@ _Ticket #126 wurde im Ticket #108 mitbearbeitet, Commit mit Verbesserung wurde i
 [649e2c8](https://github.com/SEPMFWS422A/time2meet/commit/649e2c84a5f7e765957746b3362efb1af70cbf19) & [1015f05](https://github.com/SEPMFWS422A/time2meet/commit/1015f05368055e2ece34866310ea96be8c8de79c): <br/>
   - Kleine Anpassung des User Schemas
 
-### Ticket [#99](https://github.com/SEPMFWS422A/time2meet/issues/99)
+Ticket [#99](https://github.com/SEPMFWS422A/time2meet/issues/99)
 **Ziel:**  
 - Schema für Events erstellen, das vorgibt, wie ein Event aufgebaut ist  
 - Beteiligte: Kürsat Darcan, Mohamed El Marraki, Timo Neuhaus (alle gleich beteiligt, siehe Tabelle)  
@@ -223,7 +223,7 @@ _Ticket #126 wurde im Ticket #108 mitbearbeitet, Commit mit Verbesserung wurde i
   - Initiale Erstellung des Events Schema
 
 
-### Ticket [#101](https://github.com/SEPMFWS422A/time2meet/issues/101)
+Ticket [#101](https://github.com/SEPMFWS422A/time2meet/issues/101)
 **Ziel:**  
 - Schema für Umfragen erstellen, das vorgibt, wie eine Umfrage aufgebaut ist  
 - Beteiligte: Kürsat Darcan, Mohamed El Marraki, Timo Neuhaus (alle gleich beteiligt, siehe Tabelle)  
@@ -239,7 +239,7 @@ _Ticket #126 wurde im Ticket #108 mitbearbeitet, Commit mit Verbesserung wurde i
 [0c14c0d](https://github.com/SEPMFWS422A/time2meet/commit/0c14c0d016ee0a4fd544e1ca8e49384255c15e41): <br/>
   - Kleine Anpassung des Umfrage Schemas
 
-### Ticket [#103](https://github.com/SEPMFWS422A/time2meet/issues/103)
+Ticket [#103](https://github.com/SEPMFWS422A/time2meet/issues/103)
 **Ziel:**  
 - Schema für Gruppen erstellen, das vorgibt, wie eine Gruppe aufgebaut ist  
 - Beteiligte: Kürsat Darcan, Mohamed El Marraki, Timo Neuhaus (alle gleich beteiligt, siehe Tabelle)  
@@ -252,7 +252,7 @@ _Ticket #126 wurde im Ticket #108 mitbearbeitet, Commit mit Verbesserung wurde i
 [c1c8e92](https://github.com/SEPMFWS422A/time2meet/commit/c1c8e929a695689a893f470aa9587257e93325d0): <br/>
   - Initiale Erstellung der Gruppen Schema
 
-### Ticket [#124](https://github.com/SEPMFWS422A/time2meet/issues/124)
+Ticket [#124](https://github.com/SEPMFWS422A/time2meet/issues/124)
 **Ziel:**  
 - Bugfix: Nach Logout konnte man mit dem Zurück-Button wieder auf die Seiten zugreifen, ohne sich anzumelden  
 - Beteiligte: Kürsat Darcan, Mohamed El Marraki (beide gleich beteiligt, siehe Tabelle)  
