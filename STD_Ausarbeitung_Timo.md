@@ -34,6 +34,10 @@ Zur Sicherstellung der korrekten Zusammenarbeit verschiedener Module und Kompone
 - **[23206d7](https://github.com/SEPMFWS422A/time2meet/commit/23206d7b39de80001faf323b74ef5f98fdb1f383)**
 - **[8f1d913](https://github.com/SEPMFWS422A/time2meet/commit/8f1d913f019cfc1a2ad67b515429643c24eaadbf)**
 
+3. **Ticket [#13](https://github.com/SEPMFWS422A/time2meet/issues/13):** Integration-Test für ics-Download Datei
+- **[1e5371b](https://github.com/SEPMFWS422A/time2meet/commit/1e5371b5d3552a5f3181461e407d2b6f0993f998)**
+- **[23206d7](https://github.com/SEPMFWS422A/time2meet/commit/23206d7b39de80001faf323b74ef5f98fdb1f383)**
+
 ## End-to-End Tests
 
 Die E2E-Tests überprüfen den gesamten Ablauf zentraler Funktionen aus Sicht des Nutzers. Dabei werden verschiedene Interaktionen im System getestet, um sicherzustellen, dass alle Komponenten zusammen fehlerfrei funktionieren.
